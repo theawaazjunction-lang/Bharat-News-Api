@@ -4,14 +4,19 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 28,
+    "news_count": 31,
     "headlines": [
+      "Kashmiri man drowns while trying to ford Kishanganga river to cross LoC",
+      "Texas grants SpaceX permit as data center approvals start before Hinojosa’s term",
+      "Two earthquakes measuring 3.0 &amp; 3.2 strike central California within hours",
       "Krishna Janmabhoomi case: Why the 1968 agreement remains contentious",
-      "Sonia Gandhi not an Indian citizen in 1980, yet her name on voter list: Delhi Police",
-      "Man killed as gas cylinder thrown from 3rd floor after parking argument in Delhi",
-      "Climate Action, Gender Justice and Mountain Realities Take Centre Stage At Valley Of Words 2026",
-      "Thirupparankundram Karthigai Deepam lit at ‘deepathoon’ in accordance with Supreme Court order",
-      "Mahendra H. Singhi nominated to ZRUCC for 10th consecutive term",
+      "As Delhi Chokes, Government Raps Officers Skipping Pollution Review Meetings",
+      "Prisoner allegedly attacked at Kannur Central Jail",
+      "Bengaluru Police raid 79 spas in East Division, register cases for violations",
+      "Locals in Uttarakhand oppose relocation of Jageshwar’s ancient sculptures to Delhi; officials says no shifting planned",
+      "Backing Delimitation doesn't mean tie-up with BJP, says DMK's Kanimozhi",
+      "Sonia Gandhi's pre-citizenship electoral roll entry case: Delhi Police files reports in court",
+      "Delhi PWD pulls up 13 nodal officers over absence from air pollution review meetings",
       "Shinde led Shiv Sena passes resolution supporting Delimitation Bill; asks MPs to reach Delhi",
       "‘No injustice to Telangana, no reduction in South’s representation’: BRS backs delimitation with conditions",
       "Bisleri seeks FSSAI review over West Bengal coliform finding, cites clean reports from two labs",
@@ -22,8 +27,6 @@
       "Manipur man rescued 20 days after abduction, four arrested over  ₹10 lakh ransom demand",
       "Upcoming Inflation prints may face upside risks due to base effect, El Nino, wedding demands: FinMin report",
       "Upside risks to inflation likely in coming months on festive, wedding demand: FinMin report",
-      "Binance gets preliminary approval to establish Asia hub in Bhutan",
-      "Safeguarding India’s milk bowl: Why animal nutrition must be central to the next white revolution",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
@@ -35,21 +38,23 @@
       "Archaeologists in a West Texas rock shelter found a hunting kit left untouched for about 6,500 years",
       "In September, the first confirmed natural sea turtle nests on the US West Coast were found"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "MH",
     "Lat": 19.7515,
     "Long": 75.7139,
     "State": "Maharashtra",
-    "news_count": 12,
+    "news_count": 14,
     "headlines": [
-      "‘Trophy bahut door ki baat hai’: Rohit Sharma's first priority as MI captain",
-      "'I am not prepared': Rohit Sharma reveals how he agreed to return as MI captain",
+      "Diljit on bomb threats at Mumbai concert: 'If you are not afraid, can I afford to be?'",
+      "Fadnavis alleges conspiracy to create instability in India",
       "Shinde led Shiv Sena passes resolution supporting Delimitation Bill; asks MPs to reach Delhi",
       "Maharashtra warns schools of action for barring ST students from exams over pending scholarship dues",
       "India's data centre pipeline rises 14.3% to 80 facilities in Q3 2026: Knight Frank",
       "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
+      "'I am not prepared': Rohit Sharma reveals how he agreed to return as MI captain",
+      "‘Trophy bahut door ki baat hai’: Rohit Sharma's first priority as MI captain",
       "'He has seen the best days, worst days': Rohit Sharma on Kieron Pollard",
       "Diljit Dosanjh Mumbai concert: Two people test positive for drugs at singer's event",
       "Karisma Kapoor shows her appearing to hurry away",
@@ -57,165 +62,190 @@
       "Rakesh Roshan’s Filmkraft Productions leases Mumbai office space for Rs 7 lakhs monthly rent",
       "Sonu Nigam buys commercial property in Mumbai for Rs. 31.47 crores: Report"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 9,
-    "headlines": [
-      "Invest in Kalyana Karnataka where skilled manpower is available, Priyank Kharge tells industrialists",
-      "Shivamogga MP calls upon youths to understand basic principles of Indian Constitution",
-      "Couple electrocuted while harvesting coconuts in Belagavi district",
-      "Kiran Bedi calls for special care leave for parents of children with disabilities",
-      "Karnataka to launch ‘Delhi Chalo’ protest if Centre fails to release drought relief: D.K. Shivakumar",
-      "Students, academicians in Mysuru back ASHA workers’ stir",
-      "Lecture, solo play to mark Karnataka Rajyotsava in Dharwad",
-      "Karnataka CM Shivakumar warns of 'Delhi Chalo' protest over pending drought relief",
-      "Three wanted in attack inside Pune court held after police intercept bus fleeing to Karnataka"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "TN",
     "Lat": 11.1271,
     "Long": 78.6569,
     "State": "Tamil Nadu",
-    "news_count": 8,
+    "news_count": 11,
     "headlines": [
       "'Vetrivel, Veeravel': Historic lighting of Deepam, celebrations captured in videos",
-      "In Supreme Court-Appointed Judges' Presence, Deepam Lit On Madurai Hilltop Pillar",
+      "Tamil Nadu government flags Centre’s lack of response on Chennai’s second airport, writes to Cabinet Secretary",
+      "Pond heron found dead in Coimbatore tests positive for avian influenza",
+      "The Thiruparankundram row | The lamp on the hill",
+      "India’s civilisational and national spirit have always been emotionally and culturally one, says Vice President",
+      "DMK gets separate Lok Sabha seating after support to delimitation bill, moves away from Congress",
+      "Karthigai Deepam lit atop disputed stone pillar in Madurai under SC-appointed retired judges' watch",
       "CRPF personnel deployed in Tamil Nadu's Tirupparankundram ahead of Deepathoon lamp lighting",
       "‘Victory to Lord Murugan’: PM Modi after SC orders lamp lighting at Deepathoon again",
       "Tamil Nadu TVK MLA Arul Vignesh held over obscene messages to district collector; Stalin targets govt",
-      "‘Acted at dictates of political bosses’: SC talks tough after Deepathoon order violated in Tamil Nadu",
-      "Today’s Gold Rate, November 28: Check Gold Rates in Delhi, Mumbai, Chennai",
-      "Kothari Industrial, Thiagarajar College to set up drone training and R&D centres in Madurai"
+      "Today’s Gold Rate, November 28: Check Gold Rates in Delhi, Mumbai, Chennai"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "GJ",
     "Lat": 22.2587,
     "Long": 71.1924,
     "State": "Gujarat",
-    "news_count": 7,
+    "news_count": 10,
     "headlines": [
+      "14-year-old Jensi Kanabar scripts history, shatters Sania Mirza's 24-year-old record",
       "A wall across the sea: Inside Gujarat's ambitious Kalpasar project",
+      "Gujarat Medical Student Attempts Suicide Over Ragging, 5 'Seniors' Suspended",
       "‘Crime victims must be heard before remission’: SC ruling raises questions over Bilkis Bano convicts’ bail",
       "Gujarat ATS searches Assam man’s house over alleged JeM links, Vadodara plot",
       "Gujarat to build  ₹900cr museum at Ekta Nagar with 7 galleries on state’s history, freedom struggle",
+      "Discom monetisation: Assam, Haryana & Gujarat mull listing power utilities",
       "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
       "Every decision of government needn’t be a big reform: Anand Mahindra",
       "SCOOP: Shah Rukh Khan to launch 'Daddy Cool' ft. Kareena Kapoor from King on November 25"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
-    "news_count": 6,
-    "headlines": [
-      "Post-Delimitation: What the new Lok Sabha will look like",
-      "UP consumers to get Rs 251 crore relief in December power bills",
-      "Why New Delimitation Plan Caps Assembly Seats At 650. Reason Sits In Lucknow",
-      "Yogi Adityanath Was Asked About Asaduddin Owaisi. He Replied With A \"Gift\" Dig",
-      "New bill proposes raising state assembly ceiling from 500 to 650 seats",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "AP",
     "Lat": 15.9129,
     "Long": 79.74,
     "State": "Andhra Pradesh",
-    "news_count": 5,
+    "news_count": 7,
     "headlines": [
       "Krishna Janmabhoomi case: Why the 1968 agreement remains contentious",
-      "Security beefed up as 547 gram panchayats set for phase two polls in three Rayalaseema districts",
-      "Krishna district native’s organs donated after brain death",
-      "Officials inspect Kollam Port to push satellite hub plan under Mission Samudra",
-      "18 surrendered Maoists get  ₹75 lakh rehabilitation aid in Andhra Pradesh"
+      "Input subsidies must reach farmers affected by drought and cyclones without delay, says Andhra Pradesh CM",
+      "83.5 lakh people to vote in second phase of panchayat polls in Andhra Pradesh today",
+      "1,468 polling stations set up for second phase of polls in NTR district",
+      "Chithra recalls encouragement extended by Telugu music lovers",
+      "18 surrendered Maoists get  ₹75 lakh rehabilitation aid in Andhra Pradesh",
+      "Malayalam director Liju Krishna acquitted in 2022 sexual assault case"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 5,
-    "headlines": [
-      "Kerala Chief Minister's \"Will Avenge Your Blood\" Speech Sparks Row",
-      "CM’s Kannur speech violation of the oath of office: Pinarayi Vijayan",
-      "Catholicate College to host national workshop on laboratory equipment maintenance",
-      "Officials inspect Kollam Port to push satellite hub plan under Mission Samudra",
-      "Wayanad in Keralam declared India’s first e-waste-free district"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "TG",
-    "Lat": 18.1124,
+    "Code": "UT",
+    "Lat": 30.0668,
     "Long": 79.0193,
-    "State": "Telangana",
+    "State": "Uttarakhand",
     "news_count": 5,
     "headlines": [
-      "Experts discuss advances in fistula treatment at international conference in Hyderabad",
-      "BRS to observe Deeksha Diwas across Telangana on Nov. 29",
-      "Hyderabad schools propose camera monitoring to catch traffic violators outside campuses",
-      "Four directors of Hyderabad fertility centre detained in alleged human egg trafficking case",
-      "India's data centre pipeline rises 14.3% to 80 facilities in Q3 2026: Knight Frank"
+      "7 women among 8 killed after vehicle falls into 300-metre gorge in Uttarakhand",
+      "Locals in Uttarakhand oppose relocation of Jageshwar’s ancient sculptures to Delhi; officials says no shifting planned",
+      "8 die as minivan plunges into a gorge in Uttarakhand’s Pauri Garhwal district; 4 injured",
+      "PM Modi announces ex-gratia after 8 killed as vehicle plunges into a gorge in Uttarakhand’s Pauri Garhwal district",
+      "AR Rahman says 'Rockstar' producer did not like film's music and withheld fees for 8 months"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "BR",
-    "Lat": 25.0961,
-    "Long": 85.3131,
-    "State": "Bihar",
-    "news_count": 5,
-    "headlines": [
-      "Bihar Minister resigns from the post of Assistant Professor to avoid ‘unnecessary controversy’",
-      "35 years after murder, two convicted in former Bihar minister Nagina Rai's killing",
-      "Bihar minister Ashok Choudhary resigns as assistant professor after ‘office of profit’ charge",
-      "Bihar ministers, top officials get iPads as govt rolls out e-cabinet system",
-      "Rare 'intensive' revision in Bihar four months before polls"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "CT",
     "Lat": 21.2787,
     "Long": 81.8661,
     "State": "Chhattisgarh",
-    "news_count": 5,
+    "news_count": 4,
     "headlines": [
-      "From janitor to doctorate and politician: Korean refugee still active at 90",
+      "Key accused in Chhattisgarh liquor scam arrested after deportation from UAE; sent to EOW custody",
       "BJP MP Laxmi Verma injured in Chhattisgarh car accident, admitted to AIIMS",
       "Vikas Agrawal, key accused in  ₹2,883-crore Chhattisgarh liquor case, brought back from UAE",
-      "Chhattisgarh forest dept registers case against NMDC GM after Dantewada mining dump collapse",
-      "Binance gets preliminary approval to establish Asia hub in Bhutan"
+      "Discom monetisation: Assam, Haryana & Gujarat mull listing power utilities"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
-    "Code": "GA",
-    "Lat": 15.2993,
-    "Long": 74.124,
-    "State": "Goa",
+    "Code": "BR",
+    "Lat": 25.0961,
+    "Long": 85.3131,
+    "State": "Bihar",
+    "news_count": 4,
+    "headlines": [
+      "35 years after murder, two convicted in former Bihar minister Nagina Rai's killing",
+      "Bihar minister Ashok Choudhary resigns as assistant professor after ‘office of profit’ charge",
+      "Bihar ministers, top officials get iPads as govt rolls out e-cabinet system",
+      "Rare 'intensive' revision in Bihar four months before polls"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "PB",
+    "Lat": 31.1471,
+    "Long": 75.3412,
+    "State": "Punjab",
+    "news_count": 4,
+    "headlines": [
+      "Punjab family takes man’s body to hospital on cart after ambulance fails to arrive",
+      "Tired Of Waiting For Ambulance, Punjab Family Transports Man's Body On Cart",
+      "Pungrain case: ED probes role of senior Punjab bureaucrat",
+      "Dhurandhar fame Sara Arjun bags maiden Yash Raj Films project: Report"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
+    "news_count": 4,
+    "headlines": [
+      "Post-Delimitation: What the new Lok Sabha will look like",
+      "New bill proposes raising state assembly ceiling from 500 to 650 seats",
+      "Discom monetisation: Assam, Haryana & Gujarat mull listing power utilities",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "WB",
+    "Lat": 22.9868,
+    "Long": 87.855,
+    "State": "West Bengal",
+    "news_count": 4,
+    "headlines": [
+      "14-year-old Jensi Kanabar scripts history, shatters Sania Mirza's 24-year-old record",
+      "Bisleri seeks FSSAI review over West Bengal coliform finding, cites clean reports from two labs",
+      "Bisleri faces second prosecution after coliform bacteria found in West Bengal sample: Report",
+      "'Best option': Why Pathan and Chopra see Rinku Singh as the right choice to lead KKR"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 4,
+    "headlines": [
+      "Farmers of T.N. and Karnataka should not be divided:  Vasan",
+      "Chairman of KCCDC to visit Belagavi on Sunday",
+      "Karnataka CM Shivakumar warns of 'Delhi Chalo' protest over pending drought relief",
+      "Three wanted in attack inside Pune court held after police intercept bus fleeing to Karnataka"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "TG",
+    "Lat": 18.1124,
+    "Long": 79.0193,
+    "State": "Telangana",
     "news_count": 3,
     "headlines": [
-      "Supreme Court stays Goa township project after plea alleges violation of status quo order",
-      "FSSAI sanctions prosecution against Bisleri over bacteria-positive sample",
-      "Basil Joseph says Indian cinema’s hero image makes superhero films challenging"
+      "Six arrested for conspiring to murder former Hyderabad Deputy Mayor Baba Fasiuddin",
+      "Four directors of Hyderabad fertility centre detained in alleged human egg trafficking case",
+      "India's data centre pipeline rises 14.3% to 80 facilities in Q3 2026: Knight Frank"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
+    "news_count": 3,
+    "headlines": [
+      "Prisoner allegedly attacked at Kannur Central Jail",
+      "Over 900 old voter ID cards found abandoned in sack in Keralam’s Kozhikode",
+      "Knanaya community members move Supreme Court against Kerala HC verdict on endogamy"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "AS",
@@ -224,76 +254,47 @@
     "State": "Assam",
     "news_count": 3,
     "headlines": [
-      "Assam MLA Akhil Gogoi Urges Opposition Unity Over Women's Quota Bill",
+      "ULFA Leader Gets Life Term 29 Years After Assam Activist's Murder",
       "Gujarat ATS searches Assam man’s house over alleged JeM links, Vadodara plot",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
-    "Code": "OD",
-    "Lat": 20.9517,
-    "Long": 85.0985,
-    "State": "Odisha",
-    "news_count": 3,
+    "Code": "HR",
+    "Lat": 29.0588,
+    "Long": 76.0856,
+    "State": "Haryana",
+    "news_count": 2,
     "headlines": [
-      "Odisha worker allegedly forced into Russia-Ukraine war, family seeks rescue",
-      "Odisha: Kalahandi hospital fined  ₹25 lakh for charging minor for unauthorised TB test",
-      "Odisha orders probe into BJD’s 5T school programme after CAG flags financial irregularities"
+      "How Haryana Gangster Escaped 2-Stage Murder Plot At Rohtak Dhaba",
+      "Discom monetisation: Assam, Haryana & Gujarat mull listing power utilities"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "MP",
-    "Lat": 22.9734,
-    "Long": 78.6569,
-    "State": "Madhya Pradesh",
-    "news_count": 3,
-    "headlines": [
-      "Aditya Dhar says he is a 'Yami PAGLU' in birthday post for Yami Gautam: 'You are my home'",
-      "Yami Gautam reveals how her love story with Aditya Dhar began",
-      "Chor Nikal Ke Bhaga 2 announced: Yami Gautam Dhar and Sunny Kaushal return for Netflix sequel, to premiere on December 17"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "UT",
-    "Lat": 30.0668,
-    "Long": 79.0193,
-    "State": "Uttarakhand",
-    "news_count": 3,
-    "headlines": [
-      "7, Including 6 Women, Killed As Car Falls Into Gorge In Uttarakhand",
-      "8 die as minivan plunges into a gorge in Uttarakhand’s Pauri Garhwal district; 4 injured",
-      "PM Modi announces ex-gratia after 8 killed as vehicle plunges into a gorge in Uttarakhand’s Pauri Garhwal district"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "RJ",
     "Lat": 27.0238,
     "Long": 74.2179,
     "State": "Rajasthan",
-    "news_count": 3,
+    "news_count": 2,
     "headlines": [
-      "In saree-to-salwar switch, BJP steals Congress pick, wins Rajasthan pradhan post",
       "Rajasthan HC orders probe into drug planting case; grants bail to accused",
       "Today’s Gold Rate: Latest gold prices in Coimbatore, Nagpur, Jaipur & other cities"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
-    "Code": "WB",
-    "Lat": 22.9868,
-    "Long": 87.855,
-    "State": "West Bengal",
-    "news_count": 3,
+    "Code": "MP",
+    "Lat": 22.9734,
+    "Long": 78.6569,
+    "State": "Madhya Pradesh",
+    "news_count": 2,
     "headlines": [
-      "'Best option': Why Pathan and Chopra see Rinku Singh as the right choice to lead KKR",
-      "Bisleri seeks FSSAI review over West Bengal coliform finding, cites clean reports from two labs",
-      "Bisleri faces second prosecution after coliform bacteria found in West Bengal sample: Report"
+      "Aditya Dhar says he is a 'Yami PAGLU' in birthday post for Yami Gautam: 'You are my home'",
+      "Chor Nikal Ke Bhaga 2 announced: Yami Gautam Dhar and Sunny Kaushal return for Netflix sequel, to premiere on December 17"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "MN",
@@ -305,29 +306,54 @@
       "NIA probing role of Myanmar-based ethnic armed groups, anti-India elements in terror acts in Manipur",
       "Manipur man rescued 20 days after abduction, four arrested over  ₹10 lakh ransom demand"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "NL",
     "Lat": 26.1584,
     "Long": 94.5624,
     "State": "Nagaland",
-    "news_count": 1,
+    "news_count": 2,
     "headlines": [
+      "Nagas pay homage to 39 ancestral remains repatriated from UK after a century",
       "Nagaland brings home 39 ancestral remains displayed in UK museum for over a century"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
-    "Code": "HR",
-    "Lat": 29.0588,
-    "Long": 76.0856,
-    "State": "Haryana",
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
+    "news_count": 2,
+    "headlines": [
+      "Omar announces NLU headquarters in Budgam, campus in Jammu; faces backlash",
+      "Pakistani intruder arrested along LoC in J-K's Poonch"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "OD",
+    "Lat": 20.9517,
+    "Long": 85.0985,
+    "State": "Odisha",
+    "news_count": 2,
+    "headlines": [
+      "Odisha: Kalahandi hospital fined  ₹25 lakh for charging minor for unauthorised TB test",
+      "Odisha orders probe into BJD’s 5T school programme after CAG flags financial irregularities"
+    ],
+    "last_updated": "2026-11-29 03:27:58 AM"
+  },
+  {
+    "Code": "GA",
+    "Lat": 15.2993,
+    "Long": 74.124,
+    "State": "Goa",
     "news_count": 1,
     "headlines": [
-      "Woman dies after son burns her alive over money demand in Haryana"
+      "Supreme Court stays Goa township project after plea alleges violation of status quo order"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   },
   {
     "Code": "JH",
@@ -338,17 +364,6 @@
     "headlines": [
       "JMM to announce position on women's reservation, delimitation Bills in a day or two"
     ],
-    "last_updated": "2026-11-28 08:19:49 PM"
-  },
-  {
-    "Code": "PB",
-    "Lat": 31.1471,
-    "Long": 75.3412,
-    "State": "Punjab",
-    "news_count": 1,
-    "headlines": [
-      "Dhurandhar fame Sara Arjun bags maiden Yash Raj Films project: Report"
-    ],
-    "last_updated": "2026-11-28 08:19:49 PM"
+    "last_updated": "2026-11-29 03:27:58 AM"
   }
 ]
