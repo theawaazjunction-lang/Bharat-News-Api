@@ -4,118 +4,82 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 43,
+    "news_count": 44,
     "headlines": [
-      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record",
-      "Bengal mine blast: 5 rescuers fall ill as search for 57 trapped miners continues",
-      "Many feared trapped after fire breaks out in 7-storey building in Mumbai",
-      "WFI suspension stay: Delhi HC keeps Phogat’s ban on hold; she can compete",
-      "Opinion: Opinion | Why The '$500 Billion' Question In India-US Trade Deal Is Also Political",
-      "Delhi Court Clears Karti Chidambaram In Money Laundering Case",
-      "Tai-Ahom groups threaten Assam shutdown over ST status; several detained over protest outside Assembly",
-      "Bengal mine explosion: 50+ feared trapped, rescue teams battle toxic gases",
-      "Telangana gears up to present strong case for State share in Godavari-Cauvery link",
-      "Kashi Tamil Sangamam: A bridge from Kashi to Kanniyakumari",
-      "‘Stay is very clear’: Six-month WFI ban on Vinesh Phogat suspended, says Delhi HC",
-      "Tamil Nadu Today: Resolution on fair share of Central tax devolution adopted",
+      "How Priscilla Chan's school joined efforts by world's richest to enter US classrooms",
+      "Man pays hospital bill despite insurance cover; consumer forum orders Rs 1.75L relief",
+      "Mumbai family gets Rs 13.4 lakh refund after Covid cancels South Africa trip",
+      "'India to buy coal, US goods worth $500bn &amp; cut tariffs': Trump on trade pact",
+      "Delhi man sets goal of 100 snatchings, luck runs out at 41",
+      "West Bengal Governor's \"Consequences\" Warning On Sikandar Dargah Triggers Row",
+      "Heavy snowfall likely in Himachal Pradesh, light rain expected in Delhi today",
+      "Government asks officials to closely monitor cost of shifting Central Secretariat Library",
+      "Snow, rain & fog warnings across north India; Delhi dry today",
+      "Ganga clock ticking, Delhi puts its needs first, Dhaka for talks",
+      "Congress hits back at H.D. Kumaraswamy over sting operation remarks, lists contribution of Kharges to north Karnataka",
+      "International conference of librarians in Belagavi on February 5-6",
+      "Dhami’s T.N.-inspired ritual sparks concerns over Uttarakhand’s ecology",
+      "Delhi High Court directs preservation of CDRs of Sunjay Kapur, wife Priya",
+      "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
+      "6-month ban on Vinesh Phogat to remain suspended till Jan 20: Delhi High Court",
+      "Fresh trouble for CJP's Saurav Das over passport as Chennai office files affidavit in Delhi HC",
+      "ED carries out searches at Subhash Chandra-led Essel Group premises in PMLA case",
+      "Delhi govt moves to clear pending property registrations after rejigging of sub-registrar offices",
+      "Delhi high court asks Airtel to preserve call records of Sunjay Kapur and wife Priya",
+      "4 Delhi property dealers allegedly rape Dalit help, set her afire, then ‘seek forgiveness’ in Hardiwar",
+      "Books authored by Mamata Banerjee removed from all state-run libraries in West Bengal: Minister",
+      "CBI arrests 3 ED officials for demanding  ₹90 lakh bribe from Delhi businessman",
+      "Kejriwal urges Delhi HC to dismiss CBI’s appeal in excise policy case",
+      "From tigress to crocodiles: Delhi zoo logs 63 animal escape incidents in 15 years",
       "Delhi hikes circle rates by up to 20%; agricultural land rate raised to  ₹2 crore/acre",
       "IMD warns of dense fog over Punjab, other parts of North India; likely to persist till Saturday",
       "Delhi circle rates explained: How they work, why they are being revised after 12 years",
       "Centre to send two teams to Arunachal for consultations on Siang Valley dam project",
-      "'If there’s an offence, why haven’t you filed FIR?' Court to Delhi Police in Sonia Gandhi poll roll case",
-      "Rahul Gandhi questions Modi over India-US trade pact, raises concerns over farm imports and data rules",
-      "End of a long exile? Delhi plans to bring forgotten Queen Victoria statue back into public view",
-      "After US, Canada & EU, India’s next trade targets are GCC, South Africa, Mexico, Eurasia: Piyush Goyal",
-      "Delhi government plans to hire agency to manage ticketing at Arvind Kejriwal’s former bungalow",
-      "Vincent in the city: NGMA to host rare Delhi viewing of van Gogh painting ‘The Peat Barge’ for India Biennale",
-      "DEEP, FAIR, FAST: PM Modi pitches 3 initiatives for Global South at G20 Summit in Miami",
-      "Delhi education dept directs pvt schools to raise retirement, death gratuity ceiling",
-      "‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues",
-      "India, US sign joint statement wrapping up interim trade deal talks; Trump, Modi hail new chapter in ties",
-      "Indian state-run firms prepare $4 billion debt sales on fears of rising interest rates",
-      "Chennai Metro prepares DPR for ₹4,570-crore Lighthouse–High Court underground extension",
-      "Solara raises ₹250 crore from Faering Capital",
-      "Solara raises ₹250 crore in growth funding from Faering Capital",
+      "West Bengal coal mine explosion: Death toll rises to 18, Army and Australian experts join rescue",
+      "PM Modi emerges as strongest voice for Global South at G20, puts forward 10 initiatives: Misri",
+      "India-US interim deal: Experts flag one-sided concessions, warn of precedent for future trade deals",
+      "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
-      "'Where is all the money coming from?': PSL's lucrative deals questioned",
-      "'Deliberately tortured Vinesh': Mahavir Phogat's explosive allegations against WFI",
-      "ITTF warns TTFI of suspension over non-compliance with Delhi HC order",
-      "RGV calls 'King' Siddharth Anand's 'Ram Baan' against 'raavan like south films'",
+      "Another blow for IPL! Livingstone joins Marsh, Jansen in announcing retirement",
+      "'There's enough time for big pay cheques': Shukri's take on Jansen's IPL exit",
+      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record",
       "Shreya Ghoshal sells two luxury apartments in Mumbai's Goregaon east for Rs 15.50 crores, records 308% appreciation",
       "Gauri Khan’s Mumbai restaurant TORII shut after FDA action over food safety violations: Report",
-      "Salman Khan’s mother Salma Khan hospitalized following stone-related issue; recovering well",
+      "Divers have photographed a rare Indonesian relative of Coelacanths 470 feet beneath the ocean",
       "Great Koala National Park: NSW opens 178,000 hectares; protects habitat for 12,000 koalas",
-      "Australia has opened a national park adding 178,000 hectares of state forest and public land",
-      "A South African antelope population once fell to about 17 animals but has since grown"
+      "Australia has opened a national park adding 178,000 hectares of state forest and public land"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "TN",
-    "Lat": 11.1271,
-    "Long": 78.6569,
-    "State": "Tamil Nadu",
-    "news_count": 20,
-    "headlines": [
-      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record",
-      "Three seasons without playoffs: Can CSK rebuild their winning formula at IPL auction?",
-      "Missed voting in Assembly polls due to taxi delay: court awards Rs 45,000 to passengers",
-      "'Shocked &amp; anguished': SC raps Madurai collector over Thiruparankundram Deepam row",
-      "Tamil Nadu Today: Resolution seeking exemption from TET adopted in Assembly",
-      "Tamil Nadu Today: CM Vijay drops Parandur airport project",
-      "Kashi Tamil Sangamam: A bridge from Kashi to Kanniyakumari",
-      "Stalin demands withdrawal of EVMs for Tamil Nadu local body elections",
-      "Tamil Nadu Today: All DMK MLAs decline govt. cars announced by CM Vijay",
-      "Tamil Nadu Today: IPS officer Arun files defamation suit against ‘Savukku’ Shankar",
-      "Tamil Nadu Today: CM Vijay announces car facility for MLAs",
-      "Tamil Nadu Today: Plans to offer ₹10 lakh to kin of Tamils killed in Karnataka forest",
-      "Tamil Nadu Today: Coimbatore student Amuthan murder rocks Assembly",
-      "Tamil Nadu Today: Resolution to freeze Lok Sabha seats at 543 passed",
-      "Tamil Nadu Today: Anti-NEET resolution passed in Assembly",
-      "Tamil Nadu Today: Resolution on fair share of Central tax devolution adopted",
-      "‘Cannot, shall not, will not be tolerated’: SC pulls up Tamil Nadu on Deepathoon order",
-      "Retired Maharashtra police officer kept in ‘digital arrest’ for four days, defrauded of  ₹95 lakh",
-      "Chennai Metro prepares DPR for ₹4,570-crore Lighthouse–High Court underground extension",
-      "3 seasons without playoffs: Can CSK rebuild their winning formula at IPL auction?"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "TG",
-    "Lat": 18.1124,
-    "Long": 79.0193,
-    "State": "Telangana",
-    "news_count": 12,
-    "headlines": [
-      "'Make sure you're going to get your money': Warning to players choosing PSL over IPL",
-      "Rs 1 Lakh Capital, Rs 10,000 Crore Deal? BRS Questions Telangana Summit Deals",
-      "Congress Alleges KTR Link In Telangana Human Egg Racket, His Party Hits Back",
-      "Telangana Backs Godavari-Cauvery River Link, Seeks 50% Water Share",
-      "Telangana announces online registration for tenant farmers to get farmers ID",
-      "President Droupadi Murmu to visit Tamil Nadu, Puducherry from December 16 to 18",
-      "Telangana gears up to present strong case for State share in Godavari-Cauvery link",
-      "Congress betrayed unemployed youth, failed to deliver jobs: BJP Telangana chief Ramchander Rao",
-      "Moist air, lower temperatures cover Telangana with fog on December 15",
-      "Telangana consents to Centre’s Godavari-Cauvery link project",
-      "Telangana orders probe into illegal egg extraction racket at Oasis Fertility",
-      "Telangana Deputy CM Vikramarka directs officials to be prepared to meet demand for electricity"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "MH",
     "Lat": 19.7515,
     "Long": 75.7139,
     "State": "Maharashtra",
-    "news_count": 11,
+    "news_count": 26,
     "headlines": [
-      "Many feared trapped after fire breaks out in 7-storey building in Mumbai",
-      "Shortage of Amul butter grips Mumbai, households and bulk consumers affected",
+      "Mumbai family gets Rs 13.4 lakh refund after Covid cancels South Africa trip",
+      "Mumbai widow gets Rs 72 lakh after Tata AIA rejects Covid death claim",
+      "India News Live Updates, 16 December 2026: CJP’s Abhijeet Dipke at Mumbai police station with t-shirt message",
+      "Tinted car windows are banned. Rohit Sharma got the only exception in Maharashtra",
+      "Tourist from Mumbai rented a Thar in Goa. Hours later, body fished out from Mandovi river",
+      "India news Live Updates, 10 December 2026: Maharashtra to toughen punishment for exam paper leaks",
+      "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
+      "‘Supriya Sule for Maharashtra CM’: NCP (SP)’s demand after Delimitation Bill support",
+      "In Maharashtra drought ground zero, farmers grow high-yielding arhar using drip irrigation",
+      "Karnataka CM, ministers will keep visiting Maharashtra to convince them of our need for water, says PWD Minister Satish Jarkiholi",
+      "Wearing ‘save farmers’ T-shirt, CJP founder appears before Mumbai Police after summon",
+      "Mahayuti legislators set to visit RSS memorial in Nagpur today; NCP's stand awaited",
+      "CJP founder Abhijeet Dipke to appear before Mumbai Police today over Shivaji Park protest",
+      "Dipke calls Mumbai Police summons ‘petty political games’, postpones drought-affected areas visit",
+      "Maharashtra govt announces  ₹57,757 crore drought relief package for farmers",
       "Police summon CJP’s Abhijeet Dipke for questioning tomorrow over Shivaji Park protest",
-      "Retired Maharashtra police officer kept in ‘digital arrest’ for four days, defrauded of  ₹95 lakh",
+      "Maharashtra plans integrated rail network with semi-high-speed trains, Metro and RRTS",
+      "CreditAccess Grameen shares drop 4% after interim Q3 business update. What went wrong in its Maharashtra market?",
       "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
+      "Firing outside Ektaa Kapoor’s Balaji Telefilms’ Mumbai office, Lawrence Bishnoi gang member takes responsibility: Reports",
       "Gauri Khan withdraws plea against FDA action on Torii restaurant amid food safety controversy: Report",
       "Ahaan Panday buys two apartments along with father Chikki Panday in Mumbai’s Pali Hill for Rs. 7.5 crores",
       "Anand Pandit and Vikram Bhatt's 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi",
@@ -123,76 +87,243 @@
       "Shahid Kapoor spotted in Alpine Green Bentley Bentayga Speed; here's how much the luxury SUV costs",
       "Janhvi Kapoor’s residence targeted by alleged intruder; clothes worth Rs 50,000 stolen: Reports"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "GJ",
-    "Lat": 22.2587,
-    "Long": 71.1924,
-    "State": "Gujarat",
-    "news_count": 10,
-    "headlines": [
-      "Top-heavy Titans: Gill's Gujarat hunt for missing middle-order firepower at auction",
-      "Ahmedabad plane crash probe: Pilots’ federation FIP seeks review of aircraft's tech history",
-      "AI-171 crash report must be filed in sealed cover, says Supreme Court",
-      "Supreme Court seeks Air India Ahmedabad crash probe report in sealed cover, to take call on making it public",
-      "3 of 4 Bihar NDA constituent RLM MLAs revolt against party leader over bid to ‘merge’ with BJP",
-      "Reliance Industries exports record volume of fuels to EU in November: CREA",
-      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
-      "Every decision of government needn’t be a big reform: Anand Mahindra",
-      "'King' trailer out: Shah Rukh Khan promises a high-octane action spectacle",
-      "Anand Pandit and Vikram Bhatt's 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 9,
-    "headlines": [
-      "'Not from heart, but from pen': SC rejects Kerala Cong's apology over post on CJI",
-      "CM stresses need for projects to address drinking water shortage, waterlogging in Thiruvananthapuram",
-      "DYFI seeks case against two IUML leaders over alleged threat to Keralam CPI(M) leader P. Jayarajan",
-      "CMRL-Exalogic payoff case: Kerala HC restrains ED from coercive steps against CMRL officials, adjourns appeals by Pinarayi and kin",
-      "8 years on the run, wanted criminal ‘Veerappan’ Santhosh arrested after Kerala Police lay trap in Angamaly",
-      "Keralam actor, social media influencer Amaljith found dead on railway track",
-      "SC vows ‘iron fist’ action against those undermining court's dignity, pulls up Kerala Congress",
-      "Kerala High Court grants interim arrest protection to three CMRL executives in ED case",
-      "Who was Danny aka Amal? Malayalam actor found dead in Kannur"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "BR",
     "Lat": 25.0961,
     "Long": 85.3131,
     "State": "Bihar",
-    "news_count": 5,
+    "news_count": 18,
     "headlines": [
-      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record",
-      "Key Congress meet to review RJD ties in Bihar today, all 38 district units seeking breakup: Report",
-      "3 of 4 Bihar NDA constituent RLM MLAs revolt against party leader over bid to ‘merge’ with BJP",
+      "From Orwell to Arundhati Roy, Bihar wants them all on its library shelves",
+      "India News Updates, 15 December 2026: Bihar Congress moves to end nearly 30-year alliance with RJD over Delimitation Bill",
+      "Bihar newlywed arrested for allegedly biting off husband’s tongue over ‘forced marriage’",
+      "Bihar minister dismisses JD(U) objections to Urdu school holiday shift: ‘Implementing Nitish resolution’",
+      "And then there were two: Bihar mall’s 9-day car challenge ends with dual winners",
+      "‘Instagram account hacked’: Bihar MLA Anant Singh on rumours about daughter’s divorce",
+      "Congress dispatches Surjewala to Bihar as ties with ally RJD come under strain",
+      "YouTuber-educator Khan Sir injured in road accident in Bihar",
+      "Alliance with RJD tottering, Bihar Congress leader meets Prashant Kishor",
+      "Bihar government shifts Urdu school holiday from Friday to Sunday, JD(U) objects",
+      "Methanol poisoning behind Odisha hooch tragedy that killed 37; lookout circular against Bihar trader",
+      "A year of power and political shift in Bihar",
+      "Bihar POCSO court convicts five accused in Jamui assault case of minor",
+      "RJD fires back at Congress with ‘betrayal’ charge amid strain in ties over delimitation vote",
+      "5 convicted in Jamui schoolgirl assault case that sparked nationwide outrage",
+      "Bihar Congress unanimously resolves to end nearly 3-decade alliance with RJD: Party’s state chief",
       "Rare 'intensive' revision in Bihar four months before polls",
-      "Vaibhav Sooryavanshi scripts history with unique List A hat-trick of sub-50-ball centuries"
+      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 13,
+    "headlines": [
+      "RedBus passenger misses shift after late bus, midway switch, gets Rs 18,000",
+      "Missed voting in Assembly polls due to taxi delay: court awards Rs 45,000 to passengers",
+      "Days after lamp lit at disputed Tamil Nadu site, Uttarakhand holds own ‘Karthigai Mahadeepam’",
+      "Dart fired at 4.31 am, in cage by 5.18 am: How Chennai runaway tiger was captured",
+      "Chennai tiger still free 24 hours after dart hit, zoo loses 35 lakh revenue",
+      "Kallakurichi sexual harassment case: Madras High Court grants bail to TVK MLA Arul Vignesh",
+      "Veeramani of ‘Gem Granites’ had purchased 11.788 kg of gold for investment purposes, Prakash Kanniah tells Madras High Court",
+      "Fresh trouble for CJP's Saurav Das over passport as Chennai office files affidavit in Delhi HC",
+      "TVK functionary, son arrested in Tamil Nadu after viral video shows youth forced to lick shoes",
+      "‘Cannot, shall not, will not be tolerated’: SC pulls up Tamil Nadu on Deepathoon order",
+      "Another blow for IPL! Livingstone joins Marsh, Jansen in announcing retirement",
+      "Vaibhav Sooryavanshi falls for 35 after record-breaking century in Vijay Hazare Trophy",
+      "Vijay Hazare: Sai Sudharsan scripts history with 231, breaks Travis Head's world record"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "TG",
+    "Lat": 18.1124,
+    "Long": 79.0193,
+    "State": "Telangana",
+    "news_count": 11,
+    "headlines": [
+      "Man Killed, Son Hurt After Nephew Rams School Bus Into Their Bike In Telangana",
+      "Telangana Police Busts Drug Racket Spread Across 8 States, 22 Arrested",
+      "Teen dies ‘after being made to do sit-ups for arriving late to Hyderabad school’",
+      "Video appears to show Soren snubbed at Telangana event – his party urges caution",
+      "Goud community pushes back against Nipah-toddy link, Telangana govt in damage-control mode",
+      "Telangana oocyte racket probe: ₹6.71 crore transactions traced; associate accused of helping prime suspect escape",
+      "Water supply from Singur, Manjeera reservoirs may halt from January first week: Hyderabad Water Board MD",
+      "Around 70 girl students fall ill after suspected food poisoning at hostel in Telangana",
+      "Telangana consents to Centre’s Godavari-Cauvery link project",
+      "Telangana orders probe into illegal egg extraction racket at Oasis Fertility",
+      "Vishnu Manchu warns of legal action over trolling and AI misuse"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
+    "news_count": 8,
+    "headlines": [
+      "CPI(M) accuses Kerala government of toeing Sangh line again. Latest trigger: Babri-fame archaeologist",
+      "Wedding photoshoot in Kerala waters turns tragic as boat capsizes, videographer goes missing",
+      "Congress, Left close ranks as Kerala becomes first state to reject Delimitation Bill",
+      "Kerala petrol samples show ethanol levels within 20% limit",
+      "Kerala man went to Ukraine to fulfil Poland dream. 3 months on, left without money, visa",
+      "Kerala High Court denies bail to two accused in Sreenivasan murder case",
+      "SC vows ‘iron fist’ action against those undermining court's dignity, pulls up Kerala Congress",
+      "Milma seeks Kerala government nod for milk price hike amid rising production costs"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "CT",
     "Lat": 21.2787,
     "Long": 81.8661,
     "State": "Chhattisgarh",
-    "news_count": 5,
+    "news_count": 8,
     "headlines": [
-      "Watch: Protesters storm Chhattisgarh assembly, vandalise premises; tear gas used",
-      "'Scaled walls, smashed windows': Eyewitnesses on Chhattisgarh assembly breach",
-      "Protesters from tribal group storm Chhattisgarh Assembly premises, vandalise building",
-      "20 lakh farmers in Chhattisgarh affected by crop loss due to cyclones: Congress",
-      "Protesters storm Chhattisgarh Assembly, vandalise premises amid winter session"
+      "‘Not asking for favours’: Rahul slams BJP over tribal rights row in Chhattisgarh",
+      "Thousands of tribal protesters storm Chhattisgarh Assembly building; CM, ministers evacuated",
+      "Can a Christian convert agitate on behalf of tribals? Chhattisgarh High Court asks 82-year-old man",
+      "Chhattisgarh government blames Congress over vandalism inside Assembly",
+      "Chhattisgarh govt orders major police, administrative rejig after Assembly siege by tribal protesters",
+      "Chhattisgarh govt removes intelligence chief, Raipur collector, rural SP after protesters storm state Assembly",
+      "Gram Sabha powers, tribal quota, UCC: Issues behind protest that led to Chhattisgarh Assembly breach",
+      "Protesters storm Chhattisgarh Assembly amid winter session, vandalise premises"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "MP",
+    "Lat": 22.9734,
+    "Long": 78.6569,
+    "State": "Madhya Pradesh",
+    "news_count": 7,
+    "headlines": [
+      "Nehru row overshadows Mohan Yadav presents three-year report card for Madhya Pradesh",
+      "Online terror claim puts blast at Madhya Pradesh police outpost under ATS scanner",
+      "In Madhya Pradesh, 32 of 37 Balaghat children died before they could reach a hospital",
+      "Entire Indore police outpost suspended over rape and murder of 8-year-old girl",
+      "Madhya Pradesh Congress moves no-confidence motion against Chief Minister Mohan Yadav",
+      "Textiles Ministry to launch ‘Waste to wealth’ project to produce yarn from old clothes in league with IDH",
+      "Sunny Deol’s Suryaa faces legal hurdle as MP High Court blocks teaser release on YouTube: Report"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "WB",
+    "Lat": 22.9868,
+    "Long": 87.855,
+    "State": "West Bengal",
+    "news_count": 7,
+    "headlines": [
+      "West Bengal Governor's \"Consequences\" Warning On Sikandar Dargah Triggers Row",
+      "Gold Rate Today, December 15: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "Gold Rate Today, December 11: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "Gold Rate Today, December 9: Check 18, 22 and 24 carat gold prices in Chennai, Mumbai, Delhi, Kolkata and other cities",
+      "West Bengal Speaker’s conduct in appointment of Leader of the Opposition ‘very unfortunate’, says Calcutta HC",
+      "Bengal coal mine blast LIVE: 17 bodies recovered since last night, most yet to be identified, says Paschim Bardhaman DM",
+      "West Bengal coal mine explosion: Death toll rises to 18, Army and Australian experts join rescue"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 6,
+    "headlines": [
+      "‘If health is good’: Siddaramaiah hints he may contest 2028 Karnataka elections",
+      "Responsible pharmacy practices, ethical healthcare key to a healthy India: Karnataka Governor",
+      "Karnataka CM, ministers will keep visiting Maharashtra to convince them of our need for water, says PWD Minister Satish Jarkiholi",
+      "Congress hits back at H.D. Kumaraswamy over sting operation remarks, lists contribution of Kharges to north Karnataka",
+      "International conference of librarians in Belagavi on February 5-6",
+      "Kidney transplant at CentraCare hospital in Belagavi"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "JH",
+    "Lat": 23.6102,
+    "Long": 85.2799,
+    "State": "Jharkhand",
+    "news_count": 6,
+    "headlines": [
+      "A World War II airstrip, 75,000 trees: The cost of a proposed Jharkhand airport",
+      "On way to wedding, Jharkhand woman gang-raped by 6 men; 3 arrested",
+      "Back from Uzbekistan ordeal — but Jharkhand workers don’t mind going abroad again",
+      "Taken to forest area on pretext of village fair, 4 girls ‘raped’ by 6 youths in Jharkhand",
+      "Tarali hydropower project : Centre asks Jharkhand forest officer to probe, Maharashtra seeks Rs 227 crore from Adani",
+      "Jharkhand eye title defence as women's hockey nationals get underway"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "GJ",
+    "Lat": 22.2587,
+    "Long": 71.1924,
+    "State": "Gujarat",
+    "news_count": 6,
+    "headlines": [
+      "Supreme Court seeks Air India Ahmedabad crash probe report in sealed cover, to take call on making it public",
+      "IPL Auction 2027 LIVE: Lucknow Super Giants brings the biggest purse, Gujarat Titans the smallest as 297 players go on sale",
+      "Gujarat approves ₹37,572-cr Namo Shakti Expressway from Pipavav port to Deesa",
+      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
+      "Every decision of government needn’t be a big reform: Anand Mahindra",
+      "Anand Pandit and Vikram Bhatt's 1920: Cold Winter begins filming today, stars Ahan Shetty, Anya Singh and Larissa Bonesi"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
+    "news_count": 6,
+    "headlines": [
+      "Varanasi to host two LSG home matches in IPL 2027",
+      "Stop SP, Congress in UP, or Jinnah will be glorified again: Amit Shah at Agra rally",
+      "5 get life term for murder of cow shelter worker, court draws link with Ayodhya event",
+      "Amit Shah predicts BJP's return in UP in 2027 elections, warns of ‘Jungle Raj’ under Samajwadi Party",
+      "IPL Auction 2027 LIVE: Lucknow Super Giants brings the biggest purse, Gujarat Titans the smallest as 297 players go on sale",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "UT",
+    "Lat": 30.0668,
+    "Long": 79.0193,
+    "State": "Uttarakhand",
+    "news_count": 6,
+    "headlines": [
+      "A city being rebuilt: Haridwar gets ready for 2027 Ardh Kumbh",
+      "Days after lamp lit at disputed Tamil Nadu site, Uttarakhand holds own ‘Karthigai Mahadeepam’",
+      "After deadly crashes, Uttarakhand moves to tighten helicopter surveillance, tracking",
+      "Uttarakhand ratifies delimitation Bill, but Assembly debate exposes hills vs plains fault lines",
+      "Uttarakhand Minister’s Ankita Bhandari remark sparks Assembly uproar, forces apology",
+      "4 Delhi property dealers allegedly rape Dalit help, set her afire, then ‘seek forgiveness’ in Hardiwar"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "RJ",
+    "Lat": 27.0238,
+    "Long": 74.2179,
+    "State": "Rajasthan",
+    "news_count": 4,
+    "headlines": [
+      "Disinherit Daughters Who Marry Without Parents' Consent: Rajasthan MLA",
+      "With promise to uphold principles of ‘secularism’, Rajasthan passes UCC Bill",
+      "Rajasthan assembly clears Uniform Civil Code Bill amid Opposition boycott",
+      "India News Highlights, 14 December 2026: Rajasthan passes UCC Bill, becomes fifth state to adopt uniform civil code"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "AS",
@@ -201,40 +332,39 @@
     "State": "Assam",
     "news_count": 4,
     "headlines": [
-      "Man Travels From Assam To Bengaluru, Finds Wife's House, Slits Her Throat",
-      "Assam Speaker cautions against branding people 'Bangladeshi' merely on suspicion",
-      "Tai-Ahom groups threaten Assam shutdown over ST status; several detained over protest outside Assembly",
+      "Can’t call somebody Bangladeshi just on suspicion: Assam Assembly Speaker",
+      "After mob attack on officials during eviction drive, Assam minister draws red line",
+      "Dislike for Bengali Hindus made Congress question BJP MLA’s citizenship: Assam CM",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
+    "Code": "GA",
+    "Lat": 15.2993,
+    "Long": 74.124,
+    "State": "Goa",
     "news_count": 4,
     "headlines": [
-      "Uttar Pradesh will see ‘Jungle Raj’ if ‘Jinnah bhakts’ return to power, says Amit Shah",
-      "Prior acquaintance with woman does not give man right to use physical force against her: Allahabad High Court",
-      "Amit Shah predicts BJP's return in UP in 2027 elections, warns of ‘Jungle Raj’ under Samajwadi Party",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+      "All kinds of cases… live-ins, friendly relations: Goa CM as LoP raises rape incidents",
+      "Goa Ujjwala Yojana: Aid disbursed to 2 lakh of 2.5 lakh applicants, says govt",
+      "Five IndiGo flights cancelled at Goa airport amid Microsoft Azure outage",
+      "Now, NZ all-rounder signs PSL deal despite being listed for IPL 2027 auction"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
-    "Code": "PB",
-    "Lat": 31.1471,
-    "Long": 75.3412,
-    "State": "Punjab",
-    "news_count": 4,
+    "Code": "OD",
+    "Lat": 20.9517,
+    "Long": 85.0985,
+    "State": "Odisha",
+    "news_count": 3,
     "headlines": [
-      "'He would reek of alcohol': Rahul cites 'personal experience' to attack Punjab CM",
-      "Top-heavy Titans: Gill's Gujarat hunt for missing middle-order firepower at auction",
-      "Court cancels Rs 4 lakh electricity bill, orders power company to pay man Rs 15k in relief",
-      "Punjab and Haryana HC dismisses Ram Rahim's plea seeking suspension of sentence in rape cases"
+      "BJD seeks to turn Balasore hooch deaths into political challenge for Odisha BJP",
+      "Methanol poisoning behind Odisha hooch tragedy that killed 37; lookout circular against Bihar trader",
+      "Activists demand immediate scrapping of Sijimali bauxite in Odisha"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "AR",
@@ -243,79 +373,82 @@
     "State": "Arunachal Pradesh",
     "news_count": 2,
     "headlines": [
-      "Centre to send two teams to Arunachal for consultations on Siang Valley dam project",
-      "Centre to send ministerial teams to Arunachal for consultations with locals on Siang River project"
+      "Government to send teams to Arunachal Pradesh for consultation on Siang dam project",
+      "Centre to send two teams to Arunachal for consultations on Siang Valley dam project"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "TR",
-    "Lat": 23.9408,
-    "Long": 91.9882,
-    "State": "Tripura",
-    "news_count": 2,
-    "headlines": [
-      "Tripura police arrest TUNF cadre, recover pistol and extortion notice",
-      "Tripura BJP removes mandal president after video allegedly shows him intoxicated, putting cash in pocket"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 2,
-    "headlines": [
-      "Prostitution Racket Uncovered At Karnataka Spa, 7 Women Rescued, 5 Arrested",
-      "Single women to hold State-level protest at Freedom Park in Bengaluru on December 22-23"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "PY",
-    "Lat": 11.9416,
-    "Long": 79.8083,
-    "State": "Puducherry",
-    "news_count": 2,
-    "headlines": [
-      "President Droupadi Murmu to visit Tamil Nadu, Puducherry from December 16 to 18",
-      "Puducherry fishers demand withdrawal of Coastal Zone Management Plan, merchant shipping rules"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "AP",
     "Lat": 15.9129,
     "Long": 79.74,
     "State": "Andhra Pradesh",
-    "news_count": 1,
+    "news_count": 2,
     "headlines": [
-      "AI will not replace chartered accountants: ICAI president"
+      "Naidu and Pralhad Joshi to open Green Hydrogen Summit  on December 17",
+      "Ekta Kapoor's Juhu home: A look inside Krishna bungalow"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "GA",
-    "Lat": 15.2993,
-    "Long": 74.124,
-    "State": "Goa",
-    "news_count": 1,
-    "headlines": [
-      "Goa to roll out QR-based taxi fare verification system to curb overcharging"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "HR",
     "Lat": 29.0588,
     "Long": 76.0856,
     "State": "Haryana",
-    "news_count": 1,
+    "news_count": 2,
     "headlines": [
-      "Punjab and Haryana HC dismisses Ram Rahim's plea seeking suspension of sentence in rape cases"
+      "Bahavdi to Bangkok: How a UP village girl became the face of a Haryana gang war",
+      "Haryana MLAs raise concerns over live-in relationships, push for ‘prevention’ law"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "HP",
+    "Lat": 31.1048,
+    "Long": 77.1734,
+    "State": "Himachal Pradesh",
+    "news_count": 2,
+    "headlines": [
+      "Entry to Atal Tunnel only till 4pm; Kullu DC bans vehicles towards Rohtang Pass",
+      "The girl who always excelled: Anjali Verma, held in arms racket, stuns Shimla village"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "ML",
+    "Lat": 25.467,
+    "Long": 91.3662,
+    "State": "Meghalaya",
+    "news_count": 2,
+    "headlines": [
+      "The lights finally come on in a Meghalaya village",
+      "A ropeway project in Shillong runs into stiff opposition from women"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "PB",
+    "Lat": 31.1471,
+    "Long": 75.3412,
+    "State": "Punjab",
+    "news_count": 2,
+    "headlines": [
+      "Woman beaten to death for objecting to loud music, honking outside home",
+      "Textiles Ministry to launch ‘Waste to wealth’ project to produce yarn from old clothes in league with IDH"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
+  },
+  {
+    "Code": "LA",
+    "Lat": 34.2996,
+    "Long": 78.2932,
+    "State": "Ladakh",
+    "news_count": 2,
+    "headlines": [
+      "Ladakh voted; now a question: When will new councillors take oath?",
+      "Thupstan Tsewang is a new Ladakh councillor, and he has a ‘3 Idiots’ link"
+    ],
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
     "Code": "MN",
@@ -324,41 +457,30 @@
     "State": "Manipur",
     "news_count": 1,
     "headlines": [
-      "CPI to fight first phase of Manipur polls in 10 seats, vows to beat BJP and save democracy"
+      "Election Commission visits Manipur to review poll preparations"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
-    "Code": "MP",
-    "Lat": 22.9734,
-    "Long": 78.6569,
-    "State": "Madhya Pradesh",
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
     "news_count": 1,
     "headlines": [
-      "Sunny Deol’s Suryaa faces legal hurdle as MP High Court blocks teaser release on YouTube: Report"
+      "Cross-border tunnel uncovered in J&K’s Samba – hours after infiltration bid foiled"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   },
   {
-    "Code": "RJ",
-    "Lat": 27.0238,
-    "Long": 74.2179,
-    "State": "Rajasthan",
+    "Code": "TR",
+    "Lat": 23.9408,
+    "Long": 91.9882,
+    "State": "Tripura",
     "news_count": 1,
     "headlines": [
-      "Rajasthan house approves Uniform Civil Code bill; 5th state to do so"
+      "Tripura police arrest TUNF cadre, recover pistol and extortion notice"
     ],
-    "last_updated": "2026-12-15 05:51:35 PM"
-  },
-  {
-    "Code": "WB",
-    "Lat": 22.9868,
-    "Long": 87.855,
-    "State": "West Bengal",
-    "news_count": 1,
-    "headlines": [
-      "‘All we want is news’: Families wait in tears outside West Bengal mine as rescue continues"
-    ],
-    "last_updated": "2026-12-15 05:51:35 PM"
+    "last_updated": "2026-12-16 11:44:22 AM"
   }
 ]
