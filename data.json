@@ -4,8 +4,10 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 43,
+    "news_count": 44,
     "headlines": [
+      "Shubman Gill scripts history, becomes first batter to achieve unprecedented ODI feat",
+      "'We have some good memories together': Hazlewood opens up on his bond with Kohli",
       "Cross-examination of Subramanian Swamy in National Herald case set for January 13",
       "Army rescues 3,500 tourists stranded by snowstorm in Sikkim; road shut",
       "Delhi Police's new SOP allows multiple protests at Ramlila Maidan, sets time limit",
@@ -13,10 +15,10 @@
       "\"Blatant Disregard\": Hamas Accuses Israeli PM Of Ceasefire Violations In Gaza",
       "West Bengal's draft voter list puts electorate at 6.85 crore; South 24 Parganas has most electors",
       "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
+      "Relaying of pipelines in two Karuvelipady zones likely to begin in January",
       "Water supply to be disrupted in Vizag’s West Zone on December 21, 22",
       "Delhi court directs police to register FIR over Sonia Gandhi’s electoral roll inclusion before acquiring Indian citizenship",
       "Sonia Gandhi booked over alleged fraudulent inclusion of name in 1980 voter list, FIR registered",
-      "Bengaluru North Corporation gets seven mini-electric vehicle cleaning machines",
       "Newly-married Chinakuri mine official ‘forced to join’ duty on day of blast, says father-in-law",
       "Air India aircraft parts worth  ₹2.5 crore stolen, Delhi Police registers FIR",
       "Delhi court defers Swamy’s cross-examination in National Herald case, fixes Jan 13 date",
@@ -45,23 +47,24 @@
       "India Women vs South Africa Women, 2nd ODI Live Score",
       "Joe Root surpasses Ponting to claim sole No. 3 spot in all-time Test hundreds list",
       "Back-to-back tons after Rs 6.4 cr IPL jackpot! LSG's new recruit goes on a rampage",
-      "Singer responds to Firing: Guru vows shots won't shake love",
       "EXCLUSIVE: 22 seconds of footage in Shah Rukh Khan’s King gets CENSORED; religious reference, violent scenes and ‘obscene’ gesture come under CBFC scanner",
       "BREAKING: 77 minutes GONE! Akshay Kumar-Saif Ali Khan starrer Haiwaan gets re-certified with drastically reduced runtime of just 86.57 minutes; Priyadarshan UNAWARE of the new version",
       "Shreya Ghoshal sells two luxury apartments in Mumbai's Goregaon east for Rs 15.50 crores, records 308% appreciation"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "MH",
     "Lat": 19.7515,
     "Long": 75.7139,
     "State": "Maharashtra",
-    "news_count": 22,
+    "news_count": 23,
     "headlines": [
+      "BCCI, CM rural roads scheme accounts hit as Rs 92.5 cr stolen from Bank of Maharashtra",
       "Maharashtra Government Funds, Cricket Board's Bank Account Hit In Rs 92-Crore Cyber Fraud",
       "‘Just a brief pause’: Rohit Pawar hospitalised after Nagpur farmers’ protest",
       "Manoj Jarange Patil resumes hunger strike in Beed over unfulfilled Maratha reservation demands",
+      "₹92.5 crore siphoned from key Bank of Maharashtra accounts in cyberattack",
       "Bank of Maharashtra faces cyberattack;  ₹92 cr siphoned, BCCI, govt scheme accounts compromised",
       "Maharashtra plans ‘yellow number plates’ for e-commerce delivery vehicles under new bike taxi rules",
       "SC clears Pune housing colony redevelopment, directs lone resident to vacate by Jan 15",
@@ -69,7 +72,6 @@
       "Maratha quota activist Jarange-Patil resumes hunger strike, says Maharashtra govt failed to keep promises",
       "Maharashtra hospital dean's suicide note alleges harassment by tender lobby, calls his death 'administrative murder'",
       "Air India revises international flight check-in counter closure time at Mumbai airport from December 21",
-      "Home minister Amit Shah meets Sharad Pawar at NCP(SP) chief's Mumbai residence",
       "Nayara Energy commits ₹27.5 crore to IIM Mumbai for AI, startups and scholarships",
       "Bank of Maharashtra reports cybersecurity incident, says operations unlikely to be affected",
       "India's future growth hinges on effective mobilisation of savings, investments: NSE CEO",
@@ -82,15 +84,17 @@
       "Gauri Khan withdraws plea against FDA action on Torii restaurant amid food safety controversy: Report",
       "Ahaan Panday buys two apartments along with father Chikki Panday in Mumbai’s Pali Hill for Rs. 7.5 crores"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "PB",
     "Lat": 31.1471,
     "Long": 75.3412,
     "State": "Punjab",
-    "news_count": 11,
+    "news_count": 12,
     "headlines": [
+      "Pakistan's claim of ‘unarmed civilian’ being shot on border false: BSF",
+      "BSF rejects Pakistan's claim of killing civilian, says intruder was armed with weapon, drugs",
       "Amarinder Singh | Captain returns",
       "Punjab Congress leader murder: Six, including two alleged juvenile shooters, held",
       "‘Factually incorrect, devoid of truth’: BSF rejects Pakistan’s ‘civilian’ claim over intruder killed in Punjab",
@@ -98,12 +102,11 @@
       "Two detained over video calling Kullu's Jiya village 'mini Pakistan' and threatening residents",
       "Back-to-back tons after Rs 6.4 cr IPL jackpot! LSG's new recruit goes on a rampage",
       "'Left us in the lurch': PBKS coach Ponting on Jansen's last-minute IPL withdrawal",
-      "Singer responds to Firing: Guru vows shots won't shake love",
       "Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry”",
       "Guru Randhawa’s family gets police protection after firing outside his ancestral home in Punjab; FIR registered",
       "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "GJ",
@@ -121,7 +124,25 @@
       "Shubman Gill scripts history, goes past Kohli to become fastest ever to this feat",
       "Navya Naveli graduates from IIM Ahmedabad; mom Shweta Bachchan writes, 'What's next?'"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 8,
+    "headlines": [
+      "Tamil Nadu Shocker: 4, Including Minor, Sexually Assault Woman In Tirunelveli",
+      "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
+      "TMC(M) seeks Supreme Court Bench in Chennai",
+      "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
+      "When Madras High Court toyed with the idea of having ‘financial emergency’ declared in Tamil Nadu",
+      "TN CM inspects Chennai Metro underground work; 1,898 metres of tunnelling completed",
+      "Tamil Nadu VAT Dispute: BPCL faces ₹3,306 crore penalty",
+      "'Love Bite' BO day 2: Santhanam starrer jumps 62.2%"
+    ],
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "TG",
@@ -138,41 +159,39 @@
       "'Play till 38 instead of retiring at 36': Cummins backs Marsh's PSL move",
       "Producer KS Rama Rao alleges nearly 50 bouncers stormed his Hyderabad house to evict family"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
-  },
-  {
-    "Code": "TN",
-    "Lat": 11.1271,
-    "Long": 78.6569,
-    "State": "Tamil Nadu",
-    "news_count": 7,
-    "headlines": [
-      "Tamil Nadu Shocker: 4, Including Minor, Sexually Assault Woman In Tirunelveli",
-      "DMK Slams TVK Over Clash Between Tamil Nadu Minister's Supporters And Journalists",
-      "TMC(M) seeks Supreme Court Bench in Chennai",
-      "Y.W.T.C. Charitable Trust holds inclusive Carnatic music concert in Chennai",
-      "TN CM inspects Chennai Metro underground work; 1,898 metres of tunnelling completed",
-      "Tamil Nadu VAT Dispute: BPCL faces ₹3,306 crore penalty",
-      "Jiiva reacts to 'Kaithi 2' rumours and recalls missing 'Vada Chennai'"
-    ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "GA",
     "Lat": 15.2993,
     "Long": 74.124,
     "State": "Goa",
-    "news_count": 7,
+    "news_count": 6,
     "headlines": [
       "'Rape a male problem, not woman's fault': Rahul rebukes Goa CM over 'live-in' remark",
-      "Rahul Gandhi accuses BJP of transforming Goa into drug and crime hub",
       "Rape a male problem, not a woman's fault: Rahul slams Goa CM over remarks on sexual violence",
       "BJP criticises Kanhaiya Kumar's 'fashion week' remark against Smriti Irani, says 'shows anti-woman stance of Congress'",
       "Goa govt will ensure secure employment for every youth by next Liberation Day: CM Sawant",
       "Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh",
       "Rakul says marriage only made it legally possible to live with Jackky"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
+  },
+  {
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 6,
+    "headlines": [
+      "Karnataka tusker that killed 4 workers captured after 21-hour operation; what next?",
+      "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
+      "December 30 is deadline for voter registration, correction; walkathon held for awareness",
+      "Raichur ZP CEO directs officials to submit action plan to tackle drinking water crisis",
+      "Man undergoing de-addiction treatment allegedly assaulted by staff in Gadag taluk",
+      "Marine fish catch in Karnataka declines since November 2026"
+    ],
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "BR",
@@ -187,7 +206,7 @@
       "Bihar shootout: Three killed in clash between rival gangs in Vaishali district",
       "Rare 'intensive' revision in Bihar four months before polls"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "UP",
@@ -202,22 +221,7 @@
       "Back-to-back tons after Rs 6.4 cr IPL jackpot! LSG's new recruit goes on a rampage",
       "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 5,
-    "headlines": [
-      "Karnataka tusker that killed 4 workers captured after 21-hour operation; what next?",
-      "Karnataka Lokayukta probes alleged irregularities in khata transfer of 34 acres",
-      "December 30 is deadline for voter registration, correction; walkathon held for awareness",
-      "Raichur ZP CEO directs officials to submit action plan to tackle drinking water crisis",
-      "Man undergoing de-addiction treatment allegedly assaulted by staff in Gadag taluk"
-    ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "WB",
@@ -231,7 +235,7 @@
       "West Bengal mine explosion updates: CM Adhikari chairs review meeting; death toll remains at 42",
       "Diljit Dosanjh's Kolkata concert under tight security after multiple bomb threat emails"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "AP",
@@ -245,20 +249,20 @@
       "NTR district to hold Parent-Teacher Meeting on December 22",
       "Visakhapatnam civic body unveils 24 sanitation vehicles worth ₹4.25 crore"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
-    "Code": "JK",
-    "Lat": 33.7782,
-    "Long": 76.5762,
-    "State": "Jammu and Kashmir",
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
     "news_count": 3,
     "headlines": [
-      "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
-      "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested",
-      "Jaish-e-Mohammad Terror Module Busted By J&K Police, 4 Terror Associates Arrested"
+      "Man moves Kerala High Court to trace intellectually challenged son who went missing during Sabarimala pilgrimage",
+      "Harassment attempt on boy: Congress leader held in Keralam’s Thiruvananthapuram",
+      "Prisoner booked for threatening jail official, smashing glass panes in Kerala's Kannur"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "CT",
@@ -271,7 +275,7 @@
       "Congress to raise Chhattisgarh tribal unrest, electoral process and inflation in Winter Session",
       "21 arrested over vandalism at Chhattisgarh Assembly during tribal protest, sent to judicial custody"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "AS",
@@ -284,7 +288,7 @@
       "Pangolin Rescued, Suspected Wildlife Trafficker Intercepted In Assam's Kamrup",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "MP",
@@ -297,7 +301,20 @@
       "Classroom floor caves in mid-lesson at Madhya Pradesh govt school: ‘Felt like an earthquake’ | Video",
       "Goa casino firing: 36-year-old man with alleged Bishnoi gang links arrested in Madhya Pradesh"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
+  },
+  {
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
+    "news_count": 3,
+    "headlines": [
+      "PM Modi taps Avengers Doomsday buzz to pitch govt report card",
+      "4 JeM OGWs held in Pulwama; terror module busted in Rajouri, 1 arrested",
+      "Jaish-e-Mohammad Terror Module Busted By J&K Police, 4 Terror Associates Arrested"
+    ],
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "HR",
@@ -309,19 +326,7 @@
       "INLD leader Sampat Singh accuses Haryana BJP of regional bias in doctors’ pay",
       "Property dealer killed after being attacked by group over financial dispute in Gurugram"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
-  },
-  {
-    "Code": "HP",
-    "Lat": 31.1048,
-    "Long": 77.1734,
-    "State": "Himachal Pradesh",
-    "news_count": 2,
-    "headlines": [
-      "Earthquake of magnitude 3.5 hits Himachal Pradesh's Shimla",
-      "Eight girls, including six minors, go missing from Solan home while families were at local fair"
-    ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "RJ",
@@ -333,19 +338,18 @@
       "Rajasthan: Labourers find 57 200-year-old coins in buried earthen pot",
       "Rajasthan MP Hanuman Beniwal Faces FIR As He Abuses His Security Officer"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 2,
+    "Code": "HP",
+    "Lat": 31.1048,
+    "Long": 77.1734,
+    "State": "Himachal Pradesh",
+    "news_count": 1,
     "headlines": [
-      "Harassment attempt on boy: Congress leader held in Keralam’s Thiruvananthapuram",
-      "Prisoner booked for threatening jail official, smashing glass panes in Kerala's Kannur"
+      "Eight girls, including six minors, go missing from Solan home while families were at local fair"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "OD",
@@ -356,7 +360,7 @@
     "headlines": [
       "Former Union Minister Srikant Jena calls for convening a special session to frame PESA rules for Odisha"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "NL",
@@ -367,7 +371,7 @@
     "headlines": [
       "Nagaland expects Centre''s response on RIIN by mid-January: Minister Kenye"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "MN",
@@ -378,7 +382,7 @@
     "headlines": [
       "Uttar Pradesh polls likely in 3-4 phases; CEC-led team may visit state after Jan 7 Council election"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   },
   {
     "Code": "UT",
@@ -389,6 +393,6 @@
     "headlines": [
       "Uttar Pradesh polls likely in 3-4 phases; CEC-led team may visit state after Jan 7 Council election"
     ],
-    "last_updated": "2026-12-20 04:10:30 AM"
+    "last_updated": "2026-12-20 07:04:40 AM"
   }
 ]
