@@ -4,10 +4,10 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 40,
+    "news_count": 36,
     "headlines": [
-      "Israel after Netanyahu: A new prime minister and what it means for the Middle East",
-      "Jyothy Labs moves Delhi HC over spy camera-fitted Maxo mosquito repellent devices",
+      "'Thought of killing myself': Delhi HC judge slams collegium system on last day",
+      "18-Year-Old UP Student Dies By Suicide At Rented Accommodation In Delhi",
       "Traffic Restrictions In Central Delhi For Christmas Celebrations",
       "Muted Christmas celebrations in West Bengal",
       "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying",
@@ -26,35 +26,31 @@
       "Delhi fog highlights: Capital on orange alert; 70 flights cancelled, over 60 trains delayed",
       "Delhi Assembly passes tourism bill: 5-acre Sanatan Saurya Veer Smarak planned in Burari",
       "Delhi court jails man for rest of his life for kidnapping, sexually assaulting a minor",
-      "No central data on cases pending before Juvenile Justice Boards, govt tells Rajya Sabha",
       "RBI sells $23.8 billion net in spot forex market in October",
       "South India tea output set for a sharper decline in Q1 2027 amid dry spell",
       "Foreign carriers retain Mumbai airport slots after Maharashtra CM intervenes",
       "Rising payment fraud: RBI asks banks, non-banks to run campaigns on safe digital payments",
       "Rupee among best-performing EM currencies in H2 2026, after dismal first half",
       "Air India to overhaul network, shift Europe flights from Delhi to Mumbai",
-      "Air India to double international flights from Mumbai, expand destinations to 21",
       "JK Paper, West Coast Paper Mills, other paper stocks rally up to 18%. How AI may be driving the spike",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
-      "'We could not believe': Stubbs recalls life-changing SA20 auction moment",
       "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
       "Hungama Partners with RailTel’s RailWire to bring casual gaming to broadband subscribers across North India",
       "Randeep Hooda to make South Indian film debut with Kannada film Paraak, co-starring Sriimurali",
       "EXCLUSIVE: 22 seconds of footage in Shah Rukh Khan’s King gets CENSORED; religious reference, violent scenes and ‘obscene’ gesture come under CBFC scanner",
       "Orphaned Florida panther cub who lost a leg finds a companion at zoo",
-      "Christmas Eve Supermoon: Full Moon nears Earth after sunset; skywatchers can view it unaided",
-      "Yale fossil held for 120 years linked to mysterious 66-million-year-old Mongolian bird"
+      "Christmas Eve Supermoon: Full Moon nears Earth after sunset; skywatchers can view it unaided"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "MH",
     "Lat": 19.7515,
     "Long": 75.7139,
     "State": "Maharashtra",
-    "news_count": 14,
+    "news_count": 12,
     "headlines": [
       "Beed observes bandh as Jarange’s hunger strike enters sixth day; doctors warn of deteriorating health",
       "Centre raises job guarantee to 175 days in drought-hit areas of five States",
@@ -62,16 +58,55 @@
       "Rebalancing hubs: Air India eyes more westbound flights from Mumbai to dodge airspace curbs",
       "Anupam Kher's Mumbai school defaced by Youth Congress after his national anthem challenge to Rahul Gandhi",
       "Mumbai-Ahmedabad Bullet Train project completes 378 km of viaduct work; 19 bridges and 4 tunnels ready",
-      "Balaji Telefilms firing case accused injured in encounter after ‘attacking’ cops during bid to flee in Mumbai",
       "Foreign carriers retain Mumbai airport slots after Maharashtra CM intervenes",
       "Navi Mumbai airport handles 4.7 million passengers in one year",
       "Air India to overhaul network, shift Europe flights from Delhi to Mumbai",
-      "Air India expands Mumbai international operations to offset Pakistan airspace closure",
       "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
       "3 unbeaten centuries in 6 days! Yashasvi Jaiswal makes strong case for ODI selection",
       "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "AP",
+    "Lat": 15.9129,
+    "Long": 79.74,
+    "State": "Andhra Pradesh",
+    "news_count": 11,
+    "headlines": [
+      "Between temple bells and election drums",
+      "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
+      "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
+      "‘Baseless, misleading’: SC refutes reports of religious leader or CM accompanying CJI Surya Kant to Tirupati",
+      "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
+      "Andhra Pradesh intelligence inspector masterminds  ₹17 lakh robbery from gold merchant, arrested",
+      "50 students injured as bus overturns, falls into gorge after a bat attacks driver in Andhra Pradesh’s Annamayya",
+      "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
+      "‘Dada’ BO Day 1: Balakrishna film opens at Rs. 21.75 crore",
+      "'That infectious smile': Padmini Kolhapure's warm wish for Anil Kapoor on his 70th birthday",
+      "‘Dragon’: Jr NTR wishes Anil Kapoor on his ‘17th Birthday’ with a joke"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 10,
+    "headlines": [
+      "Why 'UP ke ladke' are out of sync over Rahul's 'gaddar' campaign",
+      "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
+      "Chief Minister Vijay’s Porur land does not require NOC at all, asserts Tamil Nadu Housing Board but how? | Explained",
+      "Christmas Eve brings families together at Madurai churches",
+      "Headless body of 24-year-old IT employee found in Coimbatore; police form teams to trace missing head",
+      "Tamil Nadu CM Vijay considering demand for separate state flag, says minister",
+      "Will travel to Madurai on TN CM Vijay’s invitation: CM Shivakumar",
+      "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
+      "Tamil Nadu junked 12k forest rights claims in 5 yrs: Centre to Parl",
+      "Four new six-lane elevated corridors proposed around Chennai at ₹8,385 crore: Gadkari"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "KA",
@@ -84,33 +119,14 @@
       "Karnataka sets up India’s first Directorate of Consumer Affairs",
       "Home Minister directs police to frame SOP for operation of condiment shops",
       "One Time Settlement scheme voluntary, quarry leases won’t be cancelled for non-participation: Karnataka Mines Division",
-      "Karnataka Chief Minister D.K. Shivakumar dares H.D. Kumaraswamy to announce the Assembly seat he will contest from in 2028",
       "DK Shivakumar invites HD Kumaraswamy to contest 2028 polls from Kanakapura",
       "'Congress is united': Priyank Kharge dismisses speculation over leadership change in Karnataka",
       "CM DK Shivakumar to consult Karnataka OBC legislators on Caste Survey Report",
       "Tourists from Karnataka among six killed in collision with pickup van in Ayodhya",
-      "Five from Karnataka among six killed as pilgrims' vehicle, pickup collide in UP's Ayodhya"
+      "Five from Karnataka among six killed as pilgrims' vehicle, pickup collide in UP's Ayodhya",
+      "‘Dada’ BO Day 1: Balakrishna film opens at Rs. 21.75 crore"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
-  },
-  {
-    "Code": "AP",
-    "Lat": 15.9129,
-    "Long": 79.74,
-    "State": "Andhra Pradesh",
-    "news_count": 9,
-    "headlines": [
-      "BJP MP Purandeswari seeks crop-specific restoration assistance from Centre for cyclone-hit ryots in Andhra Pradesh",
-      "Govt. aid to sportspersons through P4 scheme yielding positive results, says NTR Collector",
-      "‘Baseless, misleading’: SC refutes reports of religious leader or CM accompanying CJI Surya Kant to Tirupati",
-      "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
-      "Andhra Pradesh intelligence inspector masterminds  ₹17 lakh robbery from gold merchant, arrested",
-      "50 students injured as bus overturns, falls into gorge after a bat attacks driver in Andhra Pradesh’s Annamayya",
-      "Supreet Chemicals IPO leads subscription bids on closing day, Krishna Buildspace over 3x, Sagar Defence sails through",
-      "'That infectious smile': Padmini Kolhapure's warm wish for Anil Kapoor on his 70th birthday",
-      "‘Dragon’: Jr NTR wishes Anil Kapoor on his ‘17th Birthday’ with a joke"
-    ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "PB",
@@ -119,71 +135,50 @@
     "State": "Punjab",
     "news_count": 9,
     "headlines": [
+      "Punjab teacher turns 300 mushroom bags into 80,000, eyes Rs 2 crore annual receipts",
       "Probe Points To Presence Of Pak-Based Handlers In Sangrur BJP Office Attack",
-      "Gurugram High-Rise Fire: Builder, His Son Arrested From Punjab",
       "Gurugram high-rise fire: Builder and son arrested in Amritsar three days after blaze claims life of woman",
       "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
-      "High court stays Punjab govt’s two key cash schemes for women ahead of assembly elections",
+      "Punjab HC stays AAP government’s two key cash schemes for women ahead of assembly elections",
       "MP’s Khargone, Punjab border new hotbeds of illegal arms supply to Haryana, police say nabbed 370 gunrunners this year",
       "Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry”",
       "Guru Randhawa’s family gets police protection after firing outside his ancestral home in Punjab; FIR registered",
       "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
-    "Code": "TN",
-    "Lat": 11.1271,
-    "Long": 78.6569,
-    "State": "Tamil Nadu",
-    "news_count": 9,
-    "headlines": [
-      "Why 'UP ke ladke' are out of sync over Rahul's 'gaddar' campaign",
-      "Hours Before She Was Beheaded, Coimbatore Techie Seen With Suspect Boyfriend",
-      "Christmas Eve brings families together at Madurai churches",
-      "Headless body of 24-year-old IT employee found in Coimbatore; police form teams to trace missing head",
-      "Tamil Nadu CM Vijay considering demand for separate state flag, says minister",
-      "Will travel to Madurai on TN CM Vijay’s invitation: CM Shivakumar",
-      "50 students injured after school bus overturns in 15-foot-deep gorge in Andhra Pradesh: Police",
-      "Tamil Nadu junked 12k forest rights claims in 5 yrs: Centre to Parl",
-      "Four new six-lane elevated corridors proposed around Chennai at ₹8,385 crore: Gadkari"
-    ],
-    "last_updated": "2026-12-25 03:19:14 AM"
-  },
-  {
-    "Code": "HR",
-    "Lat": 29.0588,
-    "Long": 76.0856,
-    "State": "Haryana",
-    "news_count": 8,
-    "headlines": [
-      "Gurugram Girl, 15, Raped By Mother's Live-In Partner, Accused Arrested",
-      "Gurugram High-Rise Fire: Builder, His Son Arrested From Punjab",
-      "Gurugram high-rise fire: Builder and son arrested in Amritsar three days after blaze claims life of woman",
-      "Haryana Cong. MPs introduce Bill seeking legal guarantee for MSP",
-      "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
-      "Two arrested for opening fire outside entrance of a private university in Gurugram",
-      "Gurugram fire: Water lines for fire-extinguishing system in society were diverted to taps, overhead tanks",
-      "Watch: 12-yo prodigy Vyom holds World No. 2 Hikaru, calls mother immediately"
-    ],
-    "last_updated": "2026-12-25 03:19:14 AM"
-  },
-  {
-    "Code": "AS",
-    "Lat": 31.1048,
-    "Long": 77.1734,
-    "State": "Assam",
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
     "news_count": 7,
     "headlines": [
-      "No Crackdown on Farmers Over Fertiliser Use, Says Assam CM",
-      "Assam Court Sentences 76-Year-Old Man To 10-Year Jail For Raping A Minor",
-      "Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech",
-      "Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri",
-      "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam",
-      "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls",
-      "VHT: Sameer Rizvi scripts history, breaks Ruturaj Gaikwad's six-hitting record"
+      "Between temple bells and election drums",
+      "BJP launches campaign song for Uttar Pradesh Assembly elections",
+      "UP minister Sanjay Nishad renews pressure on reservation issue, threatens to reconsider alliance with BJP",
+      "Tourists from Karnataka among six killed in collision with pickup van in Ayodhya",
+      "Five from Karnataka among six killed as pilgrims' vehicle, pickup collide in UP's Ayodhya",
+      "VHT: Sameer Rizvi scripts history, breaks Ruturaj Gaikwad's six-hitting record",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "GJ",
+    "Lat": 22.2587,
+    "Long": 71.1924,
+    "State": "Gujarat",
+    "news_count": 6,
+    "headlines": [
+      "37-year-old woman from Gujarat murdered by husband at US home",
+      "Mumbai-Ahmedabad Bullet Train project completes 378 km of viaduct work; 19 bridges and 4 tunnels ready",
+      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
+      "Every decision of government needn’t be a big reform: Anand Mahindra",
+      "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+      "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "TG",
@@ -193,12 +188,27 @@
     "news_count": 5,
     "headlines": [
       "PM Modi hails Cabinet's approval of railway projects in Odisha, highways expansion in Andhra Pradesh, Telangana",
-      "Churches, streets of Hyderabad lit up for Christmas",
       "Supreme Court restores Telangana HC order allowing Bishop A Simeon to resume episcopal duties",
       "Congress seeks details of suspected foreign nationals identified, removed through SIR in Telangana",
-      "ElevenLabs to offer 33 million credits to startups, partner Telangana on voice AI"
+      "ElevenLabs to offer 33 million credits to startups, partner Telangana on voice AI",
+      "‘Dada’ BO Day 1: Balakrishna film opens at Rs. 21.75 crore"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "HR",
+    "Lat": 29.0588,
+    "Long": 76.0856,
+    "State": "Haryana",
+    "news_count": 5,
+    "headlines": [
+      "Gurugram High-Rise Fire: Jewellery Missing From Victim's Body, Claims Family",
+      "Haryana Congress MPs introduce Bill seeking legal guarantee for MSP",
+      "Gurugram high-rise fire: Builder and son arrested in Amritsar three days after blaze claims life of woman",
+      "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
+      "Two arrested for opening fire outside entrance of a private university in Gurugram"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "BR",
@@ -213,65 +223,61 @@
       "Allana expands poultry business with new Bihar unit, plans to launch consumer brand",
       "Rare 'intensive' revision in Bihar four months before polls"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
-    "Code": "GJ",
-    "Lat": 22.2587,
-    "Long": 71.1924,
-    "State": "Gujarat",
+    "Code": "AS",
+    "Lat": 31.1048,
+    "Long": 77.1734,
+    "State": "Assam",
     "news_count": 5,
     "headlines": [
-      "Mumbai-Ahmedabad Bullet Train project completes 378 km of viaduct work; 19 bridges and 4 tunnels ready",
-      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
-      "Every decision of government needn’t be a big reform: Anand Mahindra",
-      "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
-      "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows"
+      "Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech",
+      "Prominent local BJP leader Ram Shankar Shukla burnt to death after car hits tree in UP’s Lakhimpur Kheri",
+      "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam",
+      "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls",
+      "VHT: Sameer Rizvi scripts history, breaks Ruturaj Gaikwad's six-hitting record"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
-    "news_count": 5,
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
+    "news_count": 3,
     "headlines": [
-      "BJP launches campaign song for Uttar Pradesh Assembly elections",
-      "Tourists from Karnataka among six killed in collision with pickup van in Ayodhya",
-      "Five from Karnataka among six killed as pilgrims' vehicle, pickup collide in UP's Ayodhya",
-      "VHT: Sameer Rizvi scripts history, breaks Ruturaj Gaikwad's six-hitting record",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+      "Kerala High Court allows Kathakali contestant to perform in State school arts fest",
+      "Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush",
+      "Get lump sum amount from Centre for poor prisoners bail: Kerala HC to state"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "OD",
     "Lat": 20.9517,
     "Long": 85.0985,
     "State": "Odisha",
-    "news_count": 4,
+    "news_count": 3,
     "headlines": [
       "India script history with record eighth straight T20I win over SL, seal series 2-0",
-      "Rs 20 extra for beer costs Odisha liquor shop Rs 6,020 in consumer court",
       "Silent killer: On the Odisha asphyxiation deaths",
       "'Can't give any instructions': Iyer on Sooryavanshi, Abhishek's explosive opening pair"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "WB",
     "Lat": 22.9868,
     "Long": 87.855,
     "State": "West Bengal",
-    "news_count": 4,
+    "news_count": 3,
     "headlines": [
       "‘Sports as people's movement’: Mandaviya eyes diaspora connect through Girmitiya Games",
-      "Hasina's Dhaka flight ticket booked from Kolkata for Dec 27: Awami League leader",
       "Muted Christmas celebrations in West Bengal",
       "West Bengal Police arrest Tulu Mondal, prime accused in fake receipt scam involving illegal stone quarrying"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "UT",
@@ -283,7 +289,7 @@
       "NTCA approves translocation of five more tigers from Corbett to Rajaji in Uttarakhand",
       "Uttarakhand Vigilance arrests 129 people, including 19 gazetted officers, since 2022"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "MP",
@@ -295,19 +301,19 @@
       "Ahom General Lachit’s statue to be unveiled at CRPF centre in Madhya Pradesh",
       "From shooting balloons at village fairs: How Jaypal won India's first LA28 Oly quota"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
+    "Code": "MN",
+    "Lat": 24.6637,
+    "Long": 93.9063,
+    "State": "Manipur",
     "news_count": 2,
     "headlines": [
-      "Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush",
-      "Get lump sum amount from Centre for poor prisoners bail: Kerala HC to state"
+      "Kuki man killed in Manipur ambush",
+      "55-yr-old Kuki man shot dead in Manipur on Christmas eve"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "RJ",
@@ -319,19 +325,7 @@
       "‘Every player dreams of playing in the IPL’: Bangladesh pacer on Rs 15 crore RR deal",
       "Sanya Malhotra turns executive producer for the FIRST time with Rajasthani short film Cheesecake"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
-  },
-  {
-    "Code": "MN",
-    "Lat": 24.6637,
-    "Long": 93.9063,
-    "State": "Manipur",
-    "news_count": 2,
-    "headlines": [
-      "Kuki man killed in Manipur ambush",
-      "Kuki man shot dead in Manipur on Christmas eve"
-    ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "CT",
@@ -342,7 +336,7 @@
     "headlines": [
       "Rupee among best-performing EM currencies in H2 2026, after dismal first half"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "HP",
@@ -353,7 +347,18 @@
     "headlines": [
       "Magnitude 4.8 earthquake hits Himachal Pradesh's Kangra"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "LD",
+    "Lat": 10.0,
+    "Long": 73.0,
+    "State": "Lakshadweep",
+    "news_count": 1,
+    "headlines": [
+      "Reports of blockade false, says Lakshadweep administration"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "JH",
@@ -364,7 +369,7 @@
     "headlines": [
       "Woman trampled to death by elephant in Jharkhand's Garhwa district"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "GA",
@@ -375,18 +380,7 @@
     "headlines": [
       "Beyond Goa and the hills, Indians redraw their holiday map"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
-  },
-  {
-    "Code": "LD",
-    "Lat": 10.0,
-    "Long": 73.0,
-    "State": "Lakshadweep",
-    "news_count": 1,
-    "headlines": [
-      "No blockade, no supply ban: Centre debunks claims over Lakshadweep cargo movement"
-    ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "ML",
@@ -397,7 +391,18 @@
     "headlines": [
       "5.1 magnitude earthquake strikes Bangladesh, tremors felt in Meghalaya, Assam"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
+  },
+  {
+    "Code": "MZ",
+    "Lat": 23.1645,
+    "Long": 92.9376,
+    "State": "Mizoram",
+    "news_count": 1,
+    "headlines": [
+      "When The Hills Light Up: How Mizoram Claiming Its Crown As India's Christmas Capital"
+    ],
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "TR",
@@ -408,7 +413,7 @@
     "headlines": [
       "Over 1,500 Tripura students enrol on Centre’s Exam Prep Karo portal for competitive exams"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "JK",
@@ -419,7 +424,7 @@
     "headlines": [
       "NC moves J&K high court against Lt Gov's nomination of 5 MLAs, calls it 'colourable exercise of power'"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   },
   {
     "Code": "LA",
@@ -430,6 +435,6 @@
     "headlines": [
       "NC moves J&K high court against Lt Gov's nomination of 5 MLAs, calls it 'colourable exercise of power'"
     ],
-    "last_updated": "2026-12-25 03:19:14 AM"
+    "last_updated": "2026-12-25 07:31:13 AM"
   }
 ]
