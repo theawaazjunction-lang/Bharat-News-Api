@@ -6,15 +6,16 @@
     "State": "Delhi",
     "news_count": 36,
     "headlines": [
+      "Pak keeper who fled to London mid-series due to death threats announces retirement",
       "What is Boxing Day Test? History, Christmas connection &amp; matches this year",
       "At least 8 dead, several feared trapped after explosion at illegal coal mine in Meghalaya",
-      "Waited 20 years for Gurgaon flat, couple gets Rs 26.96 lakh refund",
       "Christmas Rush Slows Down Delhi Traffic, Parking Lots Packed Around Saket Malls",
-      "4 Pakistanis Used Forged Documents To Obtain Indian Passports, Arrested",
       "17-year-old’s body with gun shot wound, broken spine, found in an open ground in East Delhi",
       "Law and Order: ANTF focussing on trains to bust drug peddlers",
       "For first time in decades, no CRPF personnel was killed this year, says Union Minister Amit Shah",
       "69-year-old man dies after getting trapped beneath elevator at East Marredpally home",
+      "Racing horses, galloping migration | From Jodhpur to Japan",
+      "Accused in fatal West Bengal van crash shot dead by cops",
       "Delhi sees massive traffic congestion as Christmas revellers step out to celebrate",
       "All 36 bodies recovered from Chinakuri mine identified, handed over to families",
       "17-year-old boy shoots self in Delhi, body found next to Thar SUV at deserted ground in Madhu Vihar",
@@ -35,7 +36,6 @@
       "India vs South Africa 1st WT20I live streaming: When and where to watch the match?",
       "Why is December 26 called Boxing Day? History, origin and scheduled for 2026",
       "One win down, Centurion challenge awaits: England face South Africa in Boxing Day Test",
-      "In 2000, Candice Bergen bought grand NYC apartment; 26 years later it's selling for $35 million",
       "Madhuri Dixit moves Delhi High Court to protect personality rights, seeks safeguards for signature dance steps",
       "Hungama Partners with RailTel’s RailWire to bring casual gaming to broadband subscribers across North India",
       "Randeep Hooda to make South Indian film debut with Kannada film Paraak, co-starring Sriimurali",
@@ -43,34 +43,14 @@
       "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres",
       "Swallow-tailed Kite Route Highlights Habitat Needs: Range spans 118 square miles; forests need protection"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "GJ",
-    "Lat": 22.2587,
-    "Long": 71.1924,
-    "State": "Gujarat",
-    "news_count": 10,
-    "headlines": [
-      "37-year-old woman from Gujarat murdered by husband at US home",
-      "DRI seizes 615 kg of meth precursor disguised as tile adhesive, bound for Australia",
-      "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
-      "AI could be the smartphone of new era, says Anand Mahindra",
-      "AI to transform IT services, create bigger opportunities for India: Anand Mahindra",
-      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
-      "Every decision of government needn’t be a big reform: Anand Mahindra",
-      "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
-      "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
-      "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "TN",
     "Lat": 11.1271,
     "Long": 78.6569,
     "State": "Tamil Nadu",
-    "news_count": 10,
+    "news_count": 12,
     "headlines": [
       "Coimbatore techie murder: Boyfriend arrested in Goa; search for missing head continues",
       "Vijay invites southern States’ Chief Ministers to Vettri Tamil Nadu Thiruvizha; Shivakumar confirms participation",
@@ -81,19 +61,58 @@
       "Police continue search for Coimbatore woman techie’s head, ‘tracking suspect’ seen on CCTV",
       "PMK chief Anbumani seeks 175 days of rural employment in Tamil Nadu",
       "Woman found beheaded seen on CCTV footage with suspect at bakery hours before death: Coimbatore Police",
-      "Cake, gift found near headless body of 24-year-old techie in Coimbatore ahead of her birthday"
+      "Cake, gift found near headless body of 24-year-old techie in Coimbatore ahead of her birthday",
+      "With failed monsoons, Tamil Nadu Inc braces for water stress ahead of summer",
+      "'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "GJ",
+    "Lat": 22.2587,
+    "Long": 71.1924,
+    "State": "Gujarat",
+    "news_count": 9,
+    "headlines": [
+      "37-year-old woman from Gujarat murdered by husband at US home",
+      "DRI seizes 615 kg of meth precursor disguised as tile adhesive, bound for Australia",
+      "Gujarat launches maiden CGD policy, targets LPG-free housing societies",
+      "AI could be the smartphone of new era, says Anand Mahindra",
+      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
+      "Every decision of government needn’t be a big reform: Anand Mahindra",
+      "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
+      "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
+      "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 9,
+    "headlines": [
+      "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
+      "JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere",
+      "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
+      "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
+      "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
+      "Mysuru celebrates Christmas with religious fervour",
+      "DK Shivakumar invites HD Kumaraswamy to contest 2028 polls from Kanakapura",
+      "RCB batter scripts history, smashes List A world record with 5 sixes in 5 balls",
+      "'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "UP",
     "Lat": 26.8467,
     "Long": 80.9462,
     "State": "Uttar Pradesh",
-    "news_count": 10,
+    "news_count": 9,
     "headlines": [
       "3 husbands, 3 weddings, eye on 4th: UP woman's 'marriage fraud' rocks Bhadohi",
-      "Lucknow aspiring model found dead on apartment staircase",
       "BJP launches Jan Ashirvaad Yatra in U.P. ahead of Assembly polls",
       "‘Modi ji, why are you silent?’ Rahul Gandhi targets BJP as former Uttar Pradesh MLA seeks ‘reservation-free’ India",
       "Mohammed Shami fills Form 8 to register as voter in Amroha amid UP poll debut buzz",
@@ -103,14 +122,14 @@
       "'I'll start by being honest': Marsh breaks silence on ditching IPL for PSL",
       "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "PB",
     "Lat": 31.1471,
     "Long": 75.3412,
     "State": "Punjab",
-    "news_count": 10,
+    "news_count": 9,
     "headlines": [
       "Punjab polls: Congress releases first list of 51 candidates",
       "Congress releases first list of 51 candidates for Punjab Assembly polls",
@@ -118,49 +137,11 @@
       "Congress announces first list of 51 candidates for Punjab Assembly election 2027",
       "'No one can take away your rights': Arvind Kejriwal to Punjab women after HC stays cash scheme",
       "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’",
-      "Punjab HC stays AAP government’s two key cash schemes for women ahead of assembly elections",
       "Guru Randhawa BREAKS SILENCE after firing at his ancestral home in Punjab: “You can fire shots outside my walls, but you cannot shake the love I carry”",
       "Guru Randhawa’s family gets police protection after firing outside his ancestral home in Punjab; FIR registered",
       "Goldy Dhillon claims responsibility for firing outside Guru Randhawa’s Punjab residence in viral Instagram story; threatens singer and Prem Dhillon"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 9,
-    "headlines": [
-      "RCB batter scripts history, smashes List A world record with 5 sixes in 5 balls",
-      "Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations",
-      "JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere",
-      "Farmers protest private lenders over evictions amid debt crisis in Karnataka",
-      "Karnataka orders State-wide inspections of IVF centres over illegal egg harvesting racket in Telangana",
-      "Karnataka drafts ‘Ruthu Taare’ policy to put midlife women’s health on public radar",
-      "Mysuru celebrates Christmas with religious fervour",
-      "Anganwadi workers’ demands will be examined in next Budget, says Karnataka Chief Minister D.K. Shivakumar",
-      "DK Shivakumar invites HD Kumaraswamy to contest 2028 polls from Kanakapura"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "AP",
-    "Lat": 15.9129,
-    "Long": 79.74,
-    "State": "Andhra Pradesh",
-    "news_count": 8,
-    "headlines": [
-      "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
-      "Stern action demanded for grabbing Dalit lands in Vizianagaram district",
-      "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
-      "TTD signs MoU with IISER Tirupati to improve education standards",
-      "65,000 in queues, 48-hour wait: TTD asks pilgrims to defer Tirupati temple visit",
-      "Google’s Vizag bet, A third subsea gateway for India, built on green power and local talent",
-      "Skyroot begins work on ₹400 crore rocket campus in Tirupati",
-      "Dhanush visits Tirupati with sons after paying tribute to MGR"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "TG",
@@ -178,7 +159,40 @@
       "Telangana CM Reddy seeks Centre’s nod for multi-modal logistics parks",
       "'I'll start by being honest': Marsh breaks silence on ditching IPL for PSL"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "MH",
+    "Lat": 19.7515,
+    "Long": 75.7139,
+    "State": "Maharashtra",
+    "news_count": 7,
+    "headlines": [
+      "8 wickets! Maharashtra's Shraddha scripts cricket history with record-breaking spell",
+      "DRI seizes 615 kg of meth precursor disguised as tile adhesive, bound for Australia",
+      "Maharashtra CM Fadnavis rebukes bureaucracy over passive approach; insists on a proactive approach",
+      "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
+      "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
+      "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”",
+      "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "AP",
+    "Lat": 15.9129,
+    "Long": 79.74,
+    "State": "Andhra Pradesh",
+    "news_count": 6,
+    "headlines": [
+      "Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh",
+      "Stern action demanded for grabbing Dalit lands in Vizianagaram district",
+      "Andhra Pradesh will become a platform for future space projects, says Chief Minister Chandrababu Naidu",
+      "65,000 in queues, 48-hour wait: TTD asks pilgrims to defer Tirupati temple visit",
+      "Google’s Vizag bet, A third subsea gateway for India, built on green power and local talent",
+      "Skyroot begins work on ₹400 crore rocket campus in Tirupati"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "RJ",
@@ -188,13 +202,13 @@
     "news_count": 6,
     "headlines": [
       "4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer",
-      "Congress Wins 22 Deputy Pradhan Posts, BJP 7 In 4 Rajasthan Districts",
       "511 new buses of Rajasthan Roadways flagged off in Jaipur",
+      "Racing horses, galloping migration | From Jodhpur to Japan",
       "Ajmer court murders: Haryana gangster arrested in Rajasthan’s Hanumangarh",
       "Mustard area rises 70% in Rajasthan’s Alwar district as FPOs help create clusters",
       "Sanya Malhotra turns executive producer for the FIRST time with Rajasthani short film Cheesecake"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "HR",
@@ -204,29 +218,13 @@
     "news_count": 6,
     "headlines": [
       "Motorcycle-borne assailants open fire at BJP leader's office in Haryana; 1 injured",
-      "On Camera, Haryana BJP Leader's Aide Shot At, 2 Attackers Flee",
+      "Congress takes organisation beyond block level in Haryana for the first time",
       "Union MoS Rao Inderjit Singh says he is “tired” of being blamed for Gurugram problems",
       "Shots fired outside BJP leader Rajesh Pradhan's Rohtak office; 22-year-old injured",
       "Ajmer court murders: Haryana gangster arrested in Rajasthan’s Hanumangarh",
       "4.8 magnitude earthquake hits Himachal's Kangra, tremors felt in Chandigarh: ‘Lasted for several seconds’"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "MH",
-    "Lat": 19.7515,
-    "Long": 75.7139,
-    "State": "Maharashtra",
-    "news_count": 6,
-    "headlines": [
-      "DRI seizes 615 kg of meth precursor disguised as tile adhesive, bound for Australia",
-      "Maharashtra CM Fadnavis rebukes bureaucracy over passive approach; insists on a proactive approach",
-      "AAI asks crisis-hit SpiceJet to vacate office space at various airports",
-      "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
-      "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”",
-      "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "OD",
@@ -235,27 +233,27 @@
     "State": "Odisha",
     "news_count": 5,
     "headlines": [
-      "'Has been in and out for a long time': Siraj should play in last T20I, says Agarkar",
-      "Odisha consumer panel slaps Rs 1.3 lakh liability on Swiggy over Rs 17.58 fee",
+      "8 wickets! Maharashtra's Shraddha scripts cricket history with record-breaking spell",
       "Odisha govt warns forest staff on strike after colleague killed in elephant attack",
       "Ubiqedge eyes West Asia, Africa to expand operations",
+      "'Has been in and out for a long time': Siraj should play in last T20I, says Agarkar",
       "Abhishek Sharma creates history, equals world record in Cuttack"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
-    "Code": "UT",
-    "Lat": 30.0668,
-    "Long": 79.0193,
-    "State": "Uttarakhand",
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
     "news_count": 4,
     "headlines": [
-      "17-year-old’s body with gun shot wound, broken spine, found in an open ground in East Delhi",
-      "‘Only the poor suffer’: High court moots full village consent for Uttarakhand stone crushers",
-      "NTCA approves translocation of five more tigers from Corbett to Rajaji in Uttarakhand",
-      "Uttarakhand Vigilance arrests 129 people, including 19 gazetted officers, since 2022"
+      "Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz",
+      "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
+      "Several houseboats, huts catch fire on Jammu and Kashmir's Dal Lake; no casualties",
+      "Video: Srinagar airport operations suspended after heavy snowfall"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "AS",
@@ -269,93 +267,47 @@
       "Delhi court dismisses plea seeking FIR against Assam CM Sarma over alleged hate speech",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "WB",
     "Lat": 22.9868,
     "Long": 87.855,
     "State": "West Bengal",
-    "news_count": 3,
+    "news_count": 4,
     "headlines": [
       "Mamata-Trinamool Congress leader beaten to death in Kolkata",
+      "Accused in fatal West Bengal van crash shot dead by cops",
       "All 36 bodies recovered from Chinakuri mine identified, handed over to families",
       "Opposition questions Nadia truck driver's death in retaliatory police firing; BJP says ‘bound to happen’"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
-    "Code": "JK",
-    "Lat": 33.7782,
-    "Long": 76.5762,
-    "State": "Jammu and Kashmir",
+    "Code": "UT",
+    "Lat": 30.0668,
+    "Long": 79.0193,
+    "State": "Uttarakhand",
     "news_count": 3,
     "headlines": [
-      "Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’",
-      "Several houseboats, huts catch fire on Jammu and Kashmir's Dal Lake; no casualties",
-      "Video: Srinagar airport operations suspended after heavy snowfall"
+      "17-year-old’s body with gun shot wound, broken spine, found in an open ground in East Delhi",
+      "‘Only the poor suffer’: High court moots full village consent for Uttarakhand stone crushers",
+      "NTCA approves translocation of five more tigers from Corbett to Rajaji in Uttarakhand"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
-    "Code": "BR",
-    "Lat": 25.0961,
-    "Long": 85.3131,
-    "State": "Bihar",
-    "news_count": 2,
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
+    "news_count": 3,
     "headlines": [
-      "Court rejects CBI closure report in NEET aspirant’s death case in Patna",
-      "Rare 'intensive' revision in Bihar four months before polls"
+      "Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush",
+      "'Irandu Vaanam' BO day 1: Mamitha film at 70.69% in night shows",
+      "'Athimanoharam' BO day 2: Film matches 'Thudarum' collection"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "GA",
-    "Lat": 15.2993,
-    "Long": 74.124,
-    "State": "Goa",
-    "news_count": 2,
-    "headlines": [
-      "Coimbatore techie murder: Suspect nabbed in Goa",
-      "Coimbatore techie’s boyfriend detained day after her headless body found"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "MP",
-    "Lat": 22.9734,
-    "Long": 78.6569,
-    "State": "Madhya Pradesh",
-    "news_count": 2,
-    "headlines": [
-      "Mukesh Rishi on Naseeruddin Shah's 'Dhurandhar' controversy: 'Can't insult someone like this'",
-      "Ram Gopal Varma backs Aditya Dhar amid Naseeruddin Shah's 'Dhurandhar' controversy"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "HP",
-    "Lat": 31.1048,
-    "Long": 77.1734,
-    "State": "Himachal Pradesh",
-    "news_count": 2,
-    "headlines": [
-      "White Christmas in Manali as rain and snowfall shut 172 roads across Himachal",
-      "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "CT",
-    "Lat": 21.2787,
-    "Long": 81.8661,
-    "State": "Chhattisgarh",
-    "news_count": 2,
-    "headlines": [
-      "Chhattisgarh tribal outfit in favour of probe, strict action over assembly vandalism: CM Vishnu Deo Sai",
-      "CBI brings back Anil Agrawal, key accused in Mahadev app betting case, from Dubai"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "ML",
@@ -367,41 +319,76 @@
       "At least 8 dead, several feared trapped after explosion at illegal coal mine in Meghalaya",
       "Eight Assam workers killed in explosion at illegal Meghalaya coal mine"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "GA",
+    "Lat": 15.2993,
+    "Long": 74.124,
+    "State": "Goa",
+    "news_count": 2,
+    "headlines": [
+      "Coimbatore techie murder: Suspect nabbed in Goa",
+      "Coimbatore techie’s boyfriend detained day after her headless body found"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "BR",
+    "Lat": 25.0961,
+    "Long": 85.3131,
+    "State": "Bihar",
+    "news_count": 2,
+    "headlines": [
+      "Court rejects CBI closure report in NEET aspirant’s death case in Patna",
+      "Rare 'intensive' revision in Bihar four months before polls"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "CT",
+    "Lat": 21.2787,
+    "Long": 81.8661,
+    "State": "Chhattisgarh",
+    "news_count": 2,
+    "headlines": [
+      "Chhattisgarh tribal outfit in favour of probe, strict action over assembly vandalism: CM Vishnu Deo Sai",
+      "CBI brings back Anil Agrawal, key accused in Mahadev app betting case, from Dubai"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "HP",
+    "Lat": 31.1048,
+    "Long": 77.1734,
+    "State": "Himachal Pradesh",
+    "news_count": 1,
+    "headlines": [
+      "Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
+  },
+  {
+    "Code": "MP",
+    "Lat": 22.9734,
+    "Long": 78.6569,
+    "State": "Madhya Pradesh",
+    "news_count": 1,
+    "headlines": [
+      "Mukesh Rishi on Naseeruddin Shah's 'Dhurandhar' controversy: 'Can't insult someone like this'"
+    ],
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "MN",
     "Lat": 24.6637,
     "Long": 93.9063,
     "State": "Manipur",
-    "news_count": 2,
-    "headlines": [
-      "NRC should not be rushed, says BJP ally in Manipur",
-      "55-yr-old Kuki man shot dead in Manipur on Christmas eve"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "JH",
-    "Lat": 23.6102,
-    "Long": 85.2799,
-    "State": "Jharkhand",
     "news_count": 1,
     "headlines": [
-      "Jharkhand horror: Man, 5 others held for killing 20-year-old's father"
+      "NRC should not be rushed, says BJP ally in Manipur"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
-  },
-  {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 1,
-    "headlines": [
-      "Sabarimala Temple to stop spot bookings from December 25 amid heavy pilgrim rush"
-    ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   },
   {
     "Code": "LA",
@@ -412,6 +399,6 @@
     "headlines": [
       "Congress faces uphill task to head Ladakh hill councils after 13 nominations by L-G"
     ],
-    "last_updated": "2026-12-26 03:19:01 AM"
+    "last_updated": "2026-12-26 07:26:55 AM"
   }
 ]
