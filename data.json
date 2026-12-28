@@ -4,15 +4,15 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 32,
+    "news_count": 35,
     "headlines": [
+      "Hasina's Bangladesh return bid: Normalisation of ties with Dhaka a priority for Delhi",
+      "Bomb cyclone threatens US East Coast with heavy rain, snow and flooding",
+      "West Virginia couple made one loan payment; court lets lending claim proceed",
       "Missing year-end chill? Wet, mild weather may persist in north",
-      "Hasina's Bangladesh return row: Normalisation of ties with Dhaka a priority for Delhi",
-      "Delhi RTI activist shot dead by 3 assailants while returning from gym in Dwarka",
-      "5-km chase, repeated ramming, crash: CCTV reveals how Delhi man was killed",
-      "Five ways Delhi puts your life at risk",
       "'Murder In Cold Blood Is Not Justice': Rahul Gandhi On Truck Driver's Death In Bengal 'Encounter'",
       "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
+      "Sheikh Hasina in West Bengal, to leave by road for Petrapole border: Awami League leader",
       "Meghalaya coal mine blast: NDRF warns of possible toxic gases inside rat-hole mine, says rescue teams exercising extreme caution",
       "Man arrested for cheating Delhi woman of  ₹1.20 lakh on pretext of Vietnam tour package",
       "BJP minister in West Bengal questions encounters amid protests over truck driver's killing in police firing",
@@ -25,9 +25,12 @@
       "Gold may rebound next year after sharp correction in 2026, say experts",
       "Cyber-attacks on Banks may lead to higher precautionary cash holding by customers",
       "Four Army personnel rescued from Poonch river as heavy snowfall paralyses Kashmir",
+      "China market players seek coordinated support: Report",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
+      "'Doomsday' tops US box office; 'King' opens at No. 9",
+      "WATCH: Kanye West and Bianca Censori's wedding film",
       "'The left ideology ruined my mind': Piyush Mishra opens up about his long years in theatre",
       "'King' screening stopped in Cooch Behar as protests over SRK's Durga Puja fight scene intensify",
       "Salman Khan looks FRESH and FIERCE in SVC63 teaser; Vamshi Paidipally presents him in an avatar fans will LOVE",
@@ -39,37 +42,17 @@
       "Thousands of brown pelicans that usually leave Washington for warmer waters are still on its shores in December; at least 100 have been found dead since Thanksgiving, and about 20 are now in wildlife care",
       "Wisconsin doctor restored farmland for endangered butterflies; land trust buys 230 acres"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "TN",
-    "Lat": 11.1271,
-    "Long": 78.6569,
-    "State": "Tamil Nadu",
-    "news_count": 11,
-    "headlines": [
-      "Yearender 2026: Top 10 political winners and losers - and don't forget the cockroaches",
-      "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
-      "Karur exports ₹6,000 crore worth home textile products annually: report",
-      "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
-      "Coimbatore techie likely killed by boyfriend following ‘misunderstandings’: Police",
-      "AIADMK holds crucial party meeting in Chennai amid internal rift",
-      "Coimbatore murder case: Victim’s head recovered from Valankulam Lake after 10-hour search",
-      "Severed head of woman techie recovered from lake in Coimbatore day after boyfriend held in Goa",
-      "US man who escaped police custody in Tamil Nadu held again, says he was ‘kidnapped’ during Mahakumbh mela",
-      "Chennai Port plans to merge BD2 berth with DP World container terminal for fresh 30-year concession",
-      "Govt begins phased assessment of 25 GW legacy wind projects"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "PB",
     "Lat": 31.1471,
     "Long": 75.3412,
     "State": "Punjab",
-    "news_count": 11,
+    "news_count": 12,
     "headlines": [
       "'Attending Parliament Not An Emergency': High Court Quashes Punjab MP Amritpal Singh's Parole Order",
+      "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
       "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
       "CBI raids 13 locations linked to Bhagwant Mann’s OSD, AAP hits back",
       "HT Interview | Congress poll promises will have legal backing, AAP's Punjab rule to be probed: Pargat Singh",
@@ -77,32 +60,11 @@
       "‘Thank you, Chandigarh’: PM Modi hails civic poll win, BJP calls it ‘signal’ for Punjab elections",
       "‘Chandigarh done, Punjab loading’: BJP’s BL Santosh after municipal election win",
       "BJP, Congress make big gains in Chandigarh civic body polls, AAP faces setback ahead of Punjab elections",
-      "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
+      "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others",
       "Punjab end long wait for senior women’s national hockey crown",
       "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare history"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "WB",
-    "Lat": 22.9868,
-    "Long": 87.855,
-    "State": "West Bengal",
-    "news_count": 11,
-    "headlines": [
-      "Bangladesh return: Sheikh Hasina to be escorted by hundreds from Kolkata to Benapole",
-      "Mohammed Shami named RLD national general secretary hours after joining party",
-      "'Murder In Cold Blood Is Not Justice': Rahul Gandhi On Truck Driver's Death In Bengal 'Encounter'",
-      "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
-      "Calcutta HC reserves order on plea seeking second autopsy of Nadia truck driver killed in police firing",
-      "Sheikh Hasina in Bengal, to spend night at safe house before heading to Bangladesh: Awami League leader",
-      "Bengal dancer arrested after Pak flag displayed alongside Tricolour at show in Malda",
-      "Kolkata man with ‘Pakistan links’ arrested in  ₹2,5000 crore cyber scam: Assam STF",
-      "BJP minister in West Bengal questions encounters amid protests over truck driver's killing in police firing",
-      "Sheikh Hasina to arrive in Kolkata on Sunday, security tightened along India-Bangladesh border",
-      "'King' screening stopped in Cooch Behar as protests over SRK's Durga Puja fight scene intensify"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "MH",
@@ -112,9 +74,9 @@
     "news_count": 10,
     "headlines": [
       "Pookie For Heroin, Delulu For LSD: Mumbai Cops Learn Gen-Z Slang Used As Code For Drugs",
+      "Manoj Jarange ends hunger strike on ninth day after government assurances, warns of Mumbai agitation",
       "Maharashtra govt should conduct TET examinations in Kannada in Kannada-speaking areas, says MLA",
       "Pune couple arrested in  ₹92.5-crore Bank of Maharashtra cyber fraud case; cash, cards seized",
-      "Govt begins phased assessment of 25 GW legacy wind projects",
       "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
       "'The left ideology ruined my mind': Piyush Mishra opens up about his long years in theatre",
       "Salman Khan waves to fans from his residence after midnight on 61st birthday, watch video",
@@ -122,7 +84,26 @@
       "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”",
       "Balaji Telefilms Firing Case: Alleged main shooter Himanshu Goswami's brother arrested, eighth accused held"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 9,
+    "headlines": [
+      "Yearender 2026: Top 10 political winners and losers - and don't forget the cockroaches",
+      "DPRs being prepared for four elevated corridors in Chennai: Gadkari",
+      "Karur exports ₹6,000 crore worth home textile products annually: report",
+      "What does Tamil Nadu government’s declaration of drought mean to farmers and other sections of society | Explained",
+      "Coimbatore techie likely killed by boyfriend following ‘misunderstandings’: Police",
+      "AIADMK holds crucial party meeting in Chennai amid internal rift",
+      "Coimbatore murder case: Victim’s head recovered from Valankulam Lake after 10-hour search",
+      "Severed head of woman techie recovered from lake in Coimbatore day after boyfriend held in Goa",
+      "Chennai Port plans to merge BD2 berth with DP World container terminal for fresh 30-year concession"
+    ],
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "GJ",
@@ -141,34 +122,17 @@
       "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes",
       "SCOOP: Shah Rukh Khan's King set to dominate Avengers: DoomsDay in showcasing battle in India; targets 15,000 plus shows"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 8,
-    "headlines": [
-      "Congress seals alliance with GFP, RGP for 2027 Goa Assembly elections",
-      "Karnataka minister slaps gunman at public event over towel delay; watch",
-      "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
-      "Cancelled train tickets and a last minute car journey that proved fatal",
-      "In a first, Karnataka takes TDR exchange online after years of poor uptake",
-      "Karnataka Chief Minister D.K. Shivakumar comforts girl battling cancer, tells her not to lose heart",
-      "Karnataka minister warns of legal action for singing Vande Mataram beyond 2 stanzas amid row",
-      "Kohli and Anushka Sharma's Karnataka family holiday turns SCARY as fans stop car"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "AS",
     "Lat": 31.1048,
     "Long": 77.1734,
     "State": "Assam",
-    "news_count": 8,
+    "news_count": 9,
     "headlines": [
       "Yearender 2026: Top 10 political winners and losers - and don't forget the cockroaches",
+      "Jailed MP Amritpal Singh won’t attend Parliament as HC quashes parole order",
       "Identify those responsible for coal mine blast: Meghalaya CM",
       "Kolkata man with ‘Pakistan links’ arrested in  ₹2,5000 crore cyber scam: Assam STF",
       "10 bodies taken to Assam after Meghalaya mine blast",
@@ -177,7 +141,25 @@
       "'They chose coal mafia over workers' lives': Rahul Gandhi as several workers killed in Meghalaya ‘rat-hole mine’",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
+  },
+  {
+    "Code": "WB",
+    "Lat": 22.9868,
+    "Long": 87.855,
+    "State": "West Bengal",
+    "news_count": 8,
+    "headlines": [
+      "Bangladesh return: Sheikh Hasina to be escorted by hundreds from Kolkata to Benapole",
+      "'Murder In Cold Blood Is Not Justice': Rahul Gandhi On Truck Driver's Death In Bengal 'Encounter'",
+      "Awami League leaders reach Petrapole as Hasina plans to enter Bangladesh",
+      "Calcutta HC reserves order on plea seeking second autopsy of Nadia truck driver killed in police firing",
+      "Bengal dancer arrested after Pak flag displayed alongside Tricolour at show in Malda",
+      "Kolkata man with ‘Pakistan links’ arrested in  ₹2,5000 crore cyber scam: Assam STF",
+      "BJP minister in West Bengal questions encounters amid protests over truck driver's killing in police firing",
+      "'King' screening stopped in Cooch Behar as protests over SRK's Durga Puja fight scene intensify"
+    ],
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "CT",
@@ -194,7 +176,7 @@
       "Chhattisgarh civic polls results highlights: BJP wins 9 of 17 posts, Congress gets 6",
       "Special court in Raipur grants CBI 10-day custody of accused in Mahadev betting app case"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "JK",
@@ -211,7 +193,7 @@
       "CM Omar Abdullah urges people to avoid unnecessary travel amid heavy snowfall, rain in J&K",
       "Four Army personnel rescued from Poonch river as heavy snowfall paralyses Kashmir"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "GA",
@@ -227,23 +209,23 @@
       "Severed head of woman techie recovered from lake in Coimbatore day after boyfriend held in Goa",
       "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare history"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
-    "Code": "RJ",
-    "Lat": 27.0238,
-    "Long": 74.2179,
-    "State": "Rajasthan",
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
     "news_count": 6,
     "headlines": [
-      "Rajasthan Police warns against cybercriminals impersonating senior officials, colleagues using AI-generated voices",
-      "US man held in Jaipur child abuse case in police remand, wife sent to judicial custody",
-      "American couple held in Jaipur for making child pornography, used money to lure victims",
-      "Rajasthan govt's digital services returning to normal: Officials on websites shutdown amid cyber threat",
-      "Today’s Gold Rate in India December 27: Gold prices steady in Coimbatore, Nagpur, Visakhapatnam, Surat, Jaipur (Other Cities)",
-      "Sanya Malhotra turns executive producer for the FIRST time with Rajasthani short film Cheesecake"
+      "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
+      "Fresh dog attacks spur local bodies in Ernakulam to step up population control efforts",
+      "Poonoor river in Kozhikode set for new lease of life",
+      "Girl dies after falling into uncovered well in Kasaragod",
+      "BJP alleges VIP treatment for Kerala minister at Sabarimala pilgrimage: ‘Thousands of devotees suffered’",
+      "'Athimanoharam' BO day 4: Mohanlal starrer earns Rs 7.40 cr India Net"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "ML",
@@ -259,37 +241,50 @@
       "Search operations begin at blast-hit illegal Meghalaya mine amid fears of multiple deaths",
       "'They chose coal mafia over workers' lives': Rahul Gandhi as several workers killed in Meghalaya ‘rat-hole mine’"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
-    "Code": "TG",
-    "Lat": 18.1124,
-    "Long": 79.0193,
-    "State": "Telangana",
+    "Code": "RJ",
+    "Lat": 27.0238,
+    "Long": 74.2179,
+    "State": "Rajasthan",
     "news_count": 5,
     "headlines": [
-      "Medipally aims to become Telangana’s first drug-free village",
-      "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
-      "Cyber crime-related financial losses decline by 11.40% in Karimnagar Commissionerate limits in 2026",
-      "Hyderabad crime rises 7% in 2026; crimes against women up 19%, cybercrime climbs 47%",
-      "Drinking water supply to Hyderabad from Manjeera may stop after 15 days"
+      "Rajasthan Police warns against cybercriminals impersonating senior officials, colleagues using AI-generated voices",
+      "US man held in Jaipur child abuse case in police remand, wife sent to judicial custody",
+      "American couple held in Jaipur for making child pornography, used money to lure victims",
+      "Rajasthan govt's digital services returning to normal: Officials on websites shutdown amid cyber threat",
+      "Sanya Malhotra turns executive producer for the FIRST time with Rajasthani short film Cheesecake"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
+  },
+  {
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 4,
+    "headlines": [
+      "Congress seals alliance with GFP, RGP for 2027 Goa Assembly elections",
+      "JD(S) leader sees over ₹12 crore funds diversion in Health Department in Kalaburagi",
+      "Cancelled train tickets and a last minute car journey that proved fatal",
+      "Karnataka minister warns of legal action for singing Vande Mataram beyond 2 stanzas amid row"
+    ],
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "AP",
     "Lat": 15.9129,
     "Long": 79.74,
     "State": "Andhra Pradesh",
-    "news_count": 5,
+    "news_count": 4,
     "headlines": [
       "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
       "10 killed after Tirupati pilgrims’ SUV crashes into divider on Bengaluru–Mysuru highway",
-      "Andhra Pradesh plans Stone Policy to boost value addition",
       "9 pilgrims returning from Tirupati killed in SUV crash on Bengaluru-Mysuru highway",
       "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "OD",
@@ -303,34 +298,21 @@
       "Odisha: BJD will fight, form government in 2029, says Naveen Patnaik",
       "Punjab end long wait for senior women’s national hockey crown"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
+    "Code": "HR",
+    "Lat": 29.0588,
+    "Long": 76.0856,
+    "State": "Haryana",
     "news_count": 4,
     "headlines": [
-      "‘They’ll be confined to Saifai’: Uttar Pradesh deputy CM jibes Samajwadi Party ahead of state elections",
-      "Govt to draw up action plan to boost FTA utilisation, plans month-long outreach from Jan 5",
-      "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare history",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+      "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
+      "Hockey’s home turf in Haryana turns into a drug battleground",
+      "BJP, Congress make big gains in Chandigarh civic body polls, AAP faces setback ahead of Punjab elections",
+      "Buzzing stocks: NTPC Green, Bharat Forge, BEML, Railtel, Greentech, IREDA, Data Patterns among others"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 3,
-    "headlines": [
-      "Police, child protection unit told to step up vigil against children seeking alms in Kozhikode",
-      "Girl dies after falling into uncovered well in Kasaragod",
-      "BJP alleges VIP treatment for Kerala minister at Sabarimala pilgrimage: ‘Thousands of devotees suffered’"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "MP",
@@ -343,7 +325,20 @@
       "3 university students among 4 killed in Bhopal after SUV hits divider, overturns",
       "Govt trims wheat auction quota for processors amid tepid demand, opens sales to traders via rakes"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
+  },
+  {
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
+    "news_count": 3,
+    "headlines": [
+      "‘They’ll be confined to Saifai’: Uttar Pradesh deputy CM jibes Samajwadi Party ahead of state elections",
+      "18 sixes, 196 runs! LSG's new IPL recruit Uday Saharan creates Vijay Hazare history",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+    ],
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "LA",
@@ -356,7 +351,20 @@
       "2 Dead, 63 Rescued In Ladakh Avalanches, Heavy Snow Slows Rescue Ops",
       "Congress seeks withdrawal of L-G nominated members for Ladakh hill councils"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
+  },
+  {
+    "Code": "TG",
+    "Lat": 18.1124,
+    "Long": 79.0193,
+    "State": "Telangana",
+    "news_count": 3,
+    "headlines": [
+      "Medipally aims to become Telangana’s first drug-free village",
+      "Bus carrying 51 students from Telangana overturns in A.P.’s Eluru; minor injuries reported",
+      "Cyber crime-related financial losses decline by 11.40% in Karimnagar Commissionerate limits in 2026"
+    ],
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "CH",
@@ -368,30 +376,7 @@
       "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
       "BJP, Congress make big gains in Chandigarh civic body polls, AAP faces setback ahead of Punjab elections"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "HR",
-    "Lat": 29.0588,
-    "Long": 76.0856,
-    "State": "Haryana",
-    "news_count": 2,
-    "headlines": [
-      "Chandigarh MC poll: AAP wins another ward after repolling at booth, tally rises to 3",
-      "BJP, Congress make big gains in Chandigarh civic body polls, AAP faces setback ahead of Punjab elections"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
-  },
-  {
-    "Code": "BR",
-    "Lat": 25.0961,
-    "Long": 85.3131,
-    "State": "Bihar",
-    "news_count": 1,
-    "headlines": [
-      "Rare 'intensive' revision in Bihar four months before polls"
-    ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "JH",
@@ -402,18 +387,18 @@
     "headlines": [
       "Prime accused in Odisha hooch tragedy arrested in Ranchi"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
-    "Code": "HP",
-    "Lat": 31.1048,
-    "Long": 77.1734,
-    "State": "Himachal Pradesh",
+    "Code": "BR",
+    "Lat": 25.0961,
+    "Long": 85.3131,
+    "State": "Bihar",
     "news_count": 1,
     "headlines": [
-      "Earthquake of magnitude 4.3 strikes Himachal Pradesh's Chamba at 7 km depth"
+      "Rare 'intensive' revision in Bihar four months before polls"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "SK",
@@ -424,7 +409,7 @@
     "headlines": [
       "Sikkim Police gets 48 new vehicles"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   },
   {
     "Code": "UT",
@@ -435,6 +420,6 @@
     "headlines": [
       "‘They’ll be confined to Saifai’: Uttar Pradesh deputy CM jibes Samajwadi Party ahead of state elections"
     ],
-    "last_updated": "2026-12-28 03:14:23 AM"
+    "last_updated": "2026-12-28 07:21:40 AM"
   }
 ]
