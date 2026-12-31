@@ -4,34 +4,25 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 33,
+    "news_count": 24,
     "headlines": [
-      "Sanitary pad dispenser outside washroom at Delhi airport sparks debate",
-      "Meghalaya cousins, 14 and 10, saved toddler from river; receive national award",
-      "S Jaishankar Likely To Visit Jordan, Palestine, Israel Next Month: Report",
-      "How Elon Musk's Starlink Has Trump, Putin And Zelensky Playing For His Favour",
-      "India's 2026 Foreign Policy: Trade Breakthrough, West Asia War And Diplomatic Balancing",
-      "Cloud Seeding vs Western Disturbance: In Debate Over What Brought Delhi Rain, A Third Possibility",
+      "Temperatures To Drop Across North India This Week As Cold Wave Tightens Grip",
       "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
       "Delhi rolls out elaborate New Year security plan, 45 flying squads to patrol; vehicle curbs in Connaught Place",
       "Centre approves drought assistance of ₹3,957.83 crore to Karnataka, but deducts SDRF of ₹1,195.55 crore",
       "When an orphanage shaped Mohammed Kassim’s journey through life",
-      "Madurai Central Prison riot: Prisoners leave three jail staff injured",
+      "From giant namaste, themed pillars to aircraft murals: Delhi's border points to get  ₹41-crore makeover",
       "7 convicted for kidnapping, sexually exploiting 12-year-old girl in Delhi",
       "21st Rozgar Mela: Modi to distribute 71,000 appointment letters,  ₹3,900 cr employment incentives on Jan 2",
       "Delhi traffic police advisory for New Year’s eve bans vehicular movement towards CP from 7pm",
       "Delhi HC grants bail to lawyer accused of disrupting CJI’s court in November",
-      "Delhi high court grants bail to advocate accused of making objectionable remarks against CJI Surya kant",
-      "Delhi shivers as mercury dips; Palam station records minimum of 2.8 degrees Celsius",
-      "Seek central funds for drought relief without delay, Anbumani tells TN govt",
       "Delhi HC restrains J&J from using trademark similar to FDC’s Enerzal",
-      "Indian economy shows resilience; remains exposed to AI-related risks: RBI",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
-      "India Women vs South Africa Women 3rd T20I Live Score",
+      "Sekhukhune, Luus, Wolvaardt star as South Africa beat India to clinch T20I series",
       "Joe Root at no. 3? England weigh batting order shake-up for South Africa Test decider",
-      "WTC Final Scenarios: What are India's chances after rain washes out AUS vs NZ Test?",
+      "'Doomsday' dethrones 'Titanic' from Top 10 list after 29 years",
       "Huma Qureshi leases out Mumbai apartment for Rs 72,000 per month",
       "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
       "Delhi HC rejects Sukesh Chandrashekhar’s plea to take down Love, Scam aur Dhokha from Netflix",
@@ -40,21 +31,22 @@
       "Greek archaeologists have uncovered a rare Archaic temple with two doorways on a hilltop near ancient Tenea, a design the Culture Ministry links to underworld cults and rituals for divining the future",
       "Charlie's Release: Turtle returns to ocean; rehabilitation aids recovery"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "MH",
     "Lat": 19.7515,
     "Long": 75.7139,
     "State": "Maharashtra",
-    "news_count": 12,
+    "news_count": 13,
     "headlines": [
+      "Deepak Tijori announces second marriage; actor weds Mandeep Kaur Sandhu",
+      "Mumbai couple move to village, turn 3.5 acres into thriving food forest",
       "Rohit Pawar likely to launch new outfit after 2-day meeting with fellow disgruntled colleagues",
       "Six more arrested in  ₹92.5-crore Bank of Maharashtra cyber fraud case: Police",
-      "Maharashtra turns to folk artists to spread awareness about water conservation amid drought",
-      "Rescue, relief operations intensified as winter fury continues in Jammu and Kashmir; all Maharashtra tourists safe",
       "As severe drought affects livelihoods, Maharashtra readies relief package, water conservation measures",
       "Lok Sabha election 2024: Maharashtra get interesting after splits in Shiv Sena, NCP",
+      "Deepak Tijori announces second marriage",
       "Huma Qureshi leases out Mumbai apartment for Rs 72,000 per month",
       "SCOOP: Amitabh Bachchan offers Rs. 200 crores to Ramola Bachchan to settle Jalsa property dispute; former sister-in-law reportedly turns down the offer",
       "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
@@ -62,198 +54,187 @@
       "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent",
       "Anupam Kher BREAKS SILENCE on acting school vandalism after Rahul Gandhi remarks: “I will not be scared”"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "TN",
-    "Lat": 11.1271,
-    "Long": 78.6569,
-    "State": "Tamil Nadu",
-    "news_count": 9,
-    "headlines": [
-      "RTI reply reveals appointment of Tamil Nadu CM Vijay’s two special advisers, sparks a controversy",
-      "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
-      "Madurai Central Prison riot: Prisoners leave three jail staff injured",
-      "Farmer, three boys die as tractor falls into well near Thanjavur",
-      "After techie’s beheading, streetlights installed in Coimbatore graveyard",
-      "Tamil Nadu CM Vijay announces Pongal gift hamper with  ₹1,000 cash for over 2.26 crore beneficiaries",
-      "Tamil Nadu moves top court after HC strikes down quota for Christian communities",
-      "Tamil Nadu announces ₹1,000 Pongal gift for ration card holders",
-      "BCCI appoints Tommy Simsek as head physiotherapist after 18-year CSK stint"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
-    "news_count": 9,
-    "headlines": [
-      "Uttar Pradesh Assembly polls 2027: SP offers Congress fewer than 50 seats",
-      "‘Announcement will be made soon’: Akhilesh Yadav on seat-sharing deal with Congress for Uttar Pradesh polls",
-      "Trainee pilot dies, friend survives after SUV plunges into ditch in Aligarh; family suspects foul play",
-      "Newborn dies after ambulance driver 'cuts off oxygen supply amid dispute' in UP's Bareilly",
-      "'Umeed hai': Priyanka Gandhi on whether SP-Congress seat deal for Uttar Pradesh is likely today",
-      "SP leader Ram Gopal Yadav criticises Shami for joining ‘anti-Muslim party’s ally’",
-      "Uttar Pradesh ranks highest in vehicle scrappage in Delhi-NCR",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily",
-      "Ruhani Sharma recalls insecurities after Telugu debut ‘Chi La Sow’"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "KA",
     "Lat": 15.3173,
     "Long": 75.7139,
     "State": "Karnataka",
-    "news_count": 8,
+    "news_count": 9,
     "headlines": [
+      "Fire in Hassan Institute of Medical Sciences’ cellar triggers panic",
+      "Nagarhole tribals seek written explanation from Karnataka govt. over ‘missing’ National Park record",
+      "Congress coordination panel: Managing power equations, preparing for 2028 polls",
       "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
       "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
       "Karnataka Chief Minister D.K. Shivakumar chairs meeting on Harohalli as fourth site for Bengaluru’s second airport",
       "296 food establishments inspected, notices issued to 78 in Karnataka",
-      "Karnataka told to ensure flows to T.N. as per Tribunal award and SC order till January 19",
-      "After prolonged trial, poet Varavara Rao acquitted in 2005 Pavagada Maoist attack case",
       "Which Bangalore membership club has good food?",
       "Karnataka cop suspended after posting video of him singing devotional song on duty"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 7,
+    "headlines": [
+      "Labour shortage hits MSMEs in Tiruppur and Coimbatore",
+      "Tamil Nadu government announces ₹1,000 cash, gift hampers for Pongal 2027 to rice ration card holders",
+      "Why Madras HC struck down Christian quota in Tamil Nadu",
+      "Tamil Nadu CM Vijay announces Pongal gift hamper with  ₹1,000 cash for over 2.26 crore beneficiaries",
+      "Tamil Nadu moves top court after HC strikes down quota for Christian communities",
+      "Tamil Nadu announces ₹1,000 Pongal gift for ration card holders",
+      "BCCI appoints Tommy Simsek as head physiotherapist after 18-year CSK stint"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "GJ",
     "Lat": 22.2587,
     "Long": 71.1924,
     "State": "Gujarat",
-    "news_count": 8,
+    "news_count": 7,
     "headlines": [
+      "Video call, wedding preps, then bloodbath: How horror unfolded inside Ahmedabad home",
       "Gujarat groom-to-be stabs parents and brother over dispute, then dies by suicide",
-      "Meet Bilkis Naz Mirza, one of 3 women chosen to drive India's first bullet trains",
-      "14-Year-Old Boy Given Chemotherapy At Gujarat Hospital. He Never Had Cancer",
       "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
       "Every decision of government needn’t be a big reform: Anand Mahindra",
       "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
       "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2",
       "MEGA EXCLUSIVE: Siddharth Anand gears up for a \"New King Experience; decides to edit Shah Rukh Khan starrer by 15 minutes"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
-    "Code": "JK",
-    "Lat": 33.7782,
-    "Long": 76.5762,
-    "State": "Jammu and Kashmir",
+    "Code": "AP",
+    "Lat": 15.9129,
+    "Long": 79.74,
+    "State": "Andhra Pradesh",
     "news_count": 6,
     "headlines": [
-      "Srinagar authorities warn against venturing over frozen water bodies, flags fragile ice cover",
-      "Over 1,000 stranded in snowbound Sonamarg rescued in 24 hours, ops conclude: Officials",
-      "NCERT's new Class 10 textbook introduces Operation Sindoor, Naxal-free India, threats to sovereignty",
-      "Srinagar Airport suspends night flight operations over snow accumulation on runway",
-      "Army trains 743 master trainers across 12 states for civil defence modernisation: Centre",
-      "Rescue, relief operations intensified as winter fury continues in Jammu and Kashmir; all Maharashtra tourists safe"
+      "Road accidents claimed 7,119 lives in 2026, says Andhra Pradesh DGP",
+      "‘Operation Spider’ to check smuggling of ganja and synthetic drugs in Andhra Pradesh",
+      "108 ambulance service attended to 7.72 lakh emergencies in 2026, says Andhra Pradesh Health Department",
+      "JNU student killed by roommate over mental harassment: Police",
+      "'He was intelligent, soft-spoken’: Family of JNU student found dead in hostel",
+      "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
+    "news_count": 6,
+    "headlines": [
+      "Uttar Pradesh polls 2027: SP offers Congress fewer than 50 seats",
+      "‘Announcement will be made soon’: Akhilesh Yadav on seat-sharing deal with Congress for Uttar Pradesh polls",
+      "Trainee pilot dies, friend survives after SUV plunges into ditch in Aligarh; family suspects foul play",
+      "Newborn dies after ambulance driver 'cuts off oxygen supply amid dispute' in UP's Bareilly",
+      "Uttar Pradesh ranks highest in vehicle scrappage in Delhi-NCR",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "KL",
     "Lat": 10.8505,
     "Long": 76.2711,
     "State": "Kerala",
-    "news_count": 6,
+    "news_count": 4,
     "headlines": [
+      "Kannur Mayor questions delay in action against CPI(M) office functioning without occupancy certificate",
+      "A mixed bag for Malayalam cinema",
       "Bird flu: Health department issues alert in Kozhikode",
-      "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad",
-      "Sudheeran could have aired criticisms within party forums, says Sunny Joseph",
-      "Police tighten security, impose traffic curbs in Kozhikode ahead of New Year celebrations",
-      "Preventive measures stepped up after bird flu hits Kozhikode again",
-      "BSNL pensioners’ body holds protest in Thiruvananthapuram"
+      "After 20 years, Rajashree Warrier returns to a waiting audience in Keralam’s Palakkad"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "RJ",
-    "Lat": 27.0238,
-    "Long": 74.2179,
-    "State": "Rajasthan",
-    "news_count": 6,
-    "headlines": [
-      "Police remand of US national arrested in Jaipur for child pornography extended by three days",
-      "Cold wave grips northwest India, chill likely to persist until January 1",
-      "Rajasthan shivers as Fatehpur records -3.5 degrees Celsius, Chomu slips below zero",
-      "‘There is an appetite across India for great cinema’: Dungarpur on Herzog’s six-city India tour",
-      "Army trains 743 master trainers across 12 states for civil defence modernisation: Centre",
-      "Ashoka Buildcon shares rally 8% after receiving two Rajasthan Metro projects worth Rs 2,758 crore"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "TG",
-    "Lat": 18.1124,
-    "Long": 79.0193,
-    "State": "Telangana",
-    "news_count": 5,
-    "headlines": [
-      "Telangana police invoke SC/ST Act in illegal oocyte racket case after 36 victims identified",
-      "Telangana assembly passes resolution opposing delimitation bill",
-      "Kitex to shut Kizhakkambalam fabric processing unit on December 31",
-      "Kiran Abbavaram questions lack of screens for ‘Reality’ in Hyderabad",
-      "Allu Arjun parties with Tamannaah, Rakul and Jackky Bhagnani in Goa ahead of New Year"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "PB",
-    "Lat": 31.1471,
-    "Long": 75.3412,
-    "State": "Punjab",
-    "news_count": 4,
-    "headlines": [
-      "Punjab polls 2027: AAP drops 37 sitting MLAs; who survived the ticket reshuffle",
-      "Firing outside Chandigarh club ahead of Prem Dhillon's performance",
-      "In Punjab Police Drive Against Gangsters, Nearly 90,000 Arrests In 2026",
-      "Cold wave grips northwest India, chill likely to persist until January 1"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "CT",
-    "Lat": 21.2787,
-    "Long": 81.8661,
-    "State": "Chhattisgarh",
-    "news_count": 4,
-    "headlines": [
-      "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
-      "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
-      "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna",
-      "Chhattisgarh’s tilapia exports to US may get a boost from trade deal"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "OD",
-    "Lat": 20.9517,
-    "Long": 85.0985,
-    "State": "Odisha",
-    "news_count": 3,
-    "headlines": [
-      "Odisha consumer panel orders Reliance Digital to replace defective TV or refund Rs 35k",
-      "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
-      "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "UT",
     "Lat": 30.0668,
     "Long": 79.0193,
     "State": "Uttarakhand",
-    "news_count": 3,
+    "news_count": 4,
     "headlines": [
+      "Uttarakhand Governor’s intervention clears long-pending dues of Corbett safari operators",
       "Over 5.2 Lakh women receive ₹10,000 each, under Uttarakhand self-reliance scheme",
       "Avalanche alert in 5 Uttarakhand districts; IMD warns of dense fog in plains",
       "Uttarakhand govt transfers  ₹10,000 each to 5.50 lakh women under Baini-Bhuli scheme"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "TG",
+    "Lat": 18.1124,
+    "Long": 79.0193,
+    "State": "Telangana",
+    "news_count": 4,
+    "headlines": [
+      "Infra push, conservation and early summer preparedness in focus for Hyderabad water board",
+      "Telangana HC to pronounce orders in Shailima’s plea for protection from arrest in human oocyte racket cases",
+      "Telangana police invoke SC/ST Act in illegal oocyte racket case after 36 victims identified",
+      "Telangana assembly passes resolution opposing delimitation bill"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "OD",
+    "Lat": 20.9517,
+    "Long": 85.0985,
+    "State": "Odisha",
+    "news_count": 4,
+    "headlines": [
+      "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
+      "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
+      "‘Operation Spider’ to check smuggling of ganja and synthetic drugs in Andhra Pradesh",
+      "Royal Bengal Tiger spotted in Jangalmahal region, movement captured by camera trap"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
+    "news_count": 3,
+    "headlines": [
+      "Srinagar authorities warn against venturing over frozen water bodies, flags fragile ice cover",
+      "Over 1,000 stranded in snowbound Sonamarg rescued in 24 hours, ops conclude: Officials",
+      "NCERT's new Class 10 textbook introduces Operation Sindoor, Naxal-free India, threats to sovereignty"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "PB",
+    "Lat": 31.1471,
+    "Long": 75.3412,
+    "State": "Punjab",
+    "news_count": 3,
+    "headlines": [
+      "Punjab polls 2027: AAP drops 37 sitting MLAs; who survived the ticket reshuffle",
+      "Setback For AAP In Punjab As 11 MLAs Switch Sides Ahead Of 2027 Polls",
+      "Firing outside Chandigarh club hours before Punjabi singer's concert"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "RJ",
+    "Lat": 27.0238,
+    "Long": 74.2179,
+    "State": "Rajasthan",
+    "news_count": 3,
+    "headlines": [
+      "Police remand of US national arrested in Jaipur for child pornography extended by three days",
+      "Rajasthan shivers as Fatehpur records -3.5 degrees Celsius, Chomu slips below zero",
+      "‘There is an appetite across India for great cinema’: Dungarpur on Herzog’s six-city India tour"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "BR",
@@ -263,10 +244,23 @@
     "news_count": 3,
     "headlines": [
       "Tejashwi Yadav accuses Samrat Choudhary govt of abolishing women reservation in Bihar",
-      "Bihar government proposes black SUVs for VVIP convoys",
+      "Bihar Cabinet gives nod for Licchavi University in Vaishali",
       "Rare 'intensive' revision in Bihar four months before polls"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "CT",
+    "Lat": 21.2787,
+    "Long": 81.8661,
+    "State": "Chhattisgarh",
+    "news_count": 3,
+    "headlines": [
+      "Naveen Patnaik again warns against compromising Odisha interest in Mahanadi water sharing",
+      "Odisha Cabinet approves agreement reached between Odisha, Chhattisgarh CMs on Mahanadi water sharing",
+      "Karnataka Power Corporation Limited partners with JSW to establish 1,600 MW thermal power plant in Chhattisgarh’s Godhna"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "HR",
@@ -275,23 +269,11 @@
     "State": "Haryana",
     "news_count": 3,
     "headlines": [
-      "Firing outside Chandigarh club ahead of Prem Dhillon's performance",
-      "Toddler dies after slipping through gap in third-floor railing in Faridabad",
-      "Graft-accused fire official removed from panel probing Gurugram building blaze that killed a woman"
+      "Haryana Law Student Arrested For Jumping Police Naka With Thar, Injuring Cop",
+      "Firing outside Chandigarh club hours before Punjabi singer's concert",
+      "Toddler dies after slipping through gap in third-floor railing in Faridabad"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "AP",
-    "Lat": 15.9129,
-    "Long": 79.74,
-    "State": "Andhra Pradesh",
-    "news_count": 2,
-    "headlines": [
-      "'He was intelligent, soft-spoken’: Family of JNU student found dead in hostel",
-      "Shares of Sagar Defence, Supreet Chem, Krishna Buildspace end flat on listing day"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "AS",
@@ -303,7 +285,7 @@
       "Assam: Nine Tokay Geckos worth  ₹5.4 crore rescued, two held in Cachar district",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "WB",
@@ -315,7 +297,7 @@
       "Do not deny benefits of welfare scheme to SIR deleted voters: Mamata to West Benga Govt",
       "MeitY to hold multi-city outreach on online harms paper, starting with Kolkata"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "LA",
@@ -325,9 +307,9 @@
     "news_count": 2,
     "headlines": [
       "7ft snow, failing health: Ladakh village pleads for evacuation",
-      "Death toll in avalanches in J&K, Ladakh touches 23, three others missing"
+      "Death toll in avalanches in J&K, Ladakh touches 23; three others missing"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "CH",
@@ -336,20 +318,9 @@
     "State": "Chandigarh",
     "news_count": 1,
     "headlines": [
-      "Firing outside Chandigarh club ahead of Prem Dhillon's performance"
+      "Firing outside Chandigarh club hours before Punjabi singer's concert"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "GA",
-    "Lat": 15.2993,
-    "Long": 74.124,
-    "State": "Goa",
-    "news_count": 1,
-    "headlines": [
-      "Allu Arjun parties with Tamannaah, Rakul and Jackky Bhagnani in Goa ahead of New Year"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "HP",
@@ -360,18 +331,7 @@
     "headlines": [
       "Kinnaur gorge crash victims: Carmaker executive, techie wife killed; airline manager among hurt"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
-  },
-  {
-    "Code": "ML",
-    "Lat": 25.467,
-    "Long": 91.3662,
-    "State": "Meghalaya",
-    "news_count": 1,
-    "headlines": [
-      "Meghalaya cousins, 14 and 10, saved toddler from river; receive national award"
-    ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "JH",
@@ -382,7 +342,7 @@
     "headlines": [
       "Tribal students walk out of Jharkhand hostel, allege harassment by warden, teachers"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
   },
   {
     "Code": "LD",
@@ -393,6 +353,28 @@
     "headlines": [
       "Muslim Youth League protests in solidarity with Lakshadweep residents"
     ],
-    "last_updated": "2026-12-31 04:06:36 AM"
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "MN",
+    "Lat": 24.6637,
+    "Long": 93.9063,
+    "State": "Manipur",
+    "news_count": 1,
+    "headlines": [
+      "Thousands gather in Manipur's Ukhrul to bid farewell to seven Nagas killed in attack"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
+  },
+  {
+    "Code": "TR",
+    "Lat": 23.9408,
+    "Long": 91.9882,
+    "State": "Tripura",
+    "news_count": 1,
+    "headlines": [
+      "Bangladesh to open private visa application centre in Agartala from January 1"
+    ],
+    "last_updated": "2026-12-31 08:47:11 AM"
   }
 ]
