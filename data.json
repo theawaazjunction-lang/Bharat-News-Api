@@ -4,18 +4,16 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 41,
+    "news_count": 42,
     "headlines": [
-      "South Carolina couple protect 1,100 acres of family land with conservation deal",
+      "Avalanche buries J&amp;K village along LoC, 31 bodies recovered, 25 still missing",
+      "Haryana governor abruptly removed from office",
+      "$40 flea market find: 1811 North Carolina birth record valued at up to $25k",
       "LA28 Olympics: India qualify for men's and women's cricket events",
-      "'He promised to change our lives': JNU student's murder leaves family devastated",
-      "Delhi Metro extends New Year's Eve services; last trains to run at 1 am, 20-min frequency",
-      "Dhaka: Hundreds march towards Indian High Commission; police deployed to stop protesters",
+      "26-Year-Old Man Dies After Jumping In Front Of Delhi Metro Train: Cops",
+      "Government Plans 200 More Trains For Delhi Region Over Next 4 Years",
       "Delhi Metro To Run Till 1 am On New Year's Eve",
-      "Delhi Breathes A Little Easier In 2026, Records Second-Best AQI In 11 Years",
       "West Bengal to introduce ‘one class, one teacher’ system across primary schools",
-      "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
-      "Central assistance given as per drought manual prepared in UPA regime, says BJP",
       "Naidu orders comprehensive probe into Telugu student's death at JNU",
       "Past confrontation, row over girlfriend led to fatal attack, claims JNU murder accused’s family",
       "7 killed, 4 injured as Tata Sumo meets with accident in Arunachal Pradesh's West Kameng: Police",
@@ -28,9 +26,12 @@
       "Delhi wakes up to chilly New Year's Eve, Palam records 4.9°C; AQI remains in 'poor' category",
       "Delhi traffic violations 2026: Wrong-side driving prosecutions soar 86.5%, improper parking tops list",
       "From giant namaste, themed pillars to aircraft murals: Delhi's border points to get  ₹41-crore makeover",
+      "Trump hikes tariffs on Canadian cars to 35% amid escalating trade tensions",
       "Israel aims to revive India-Middle East-Europe economic corridor plan",
       "India’s reservoirs’ storage situation turns grim as water level drops below 40% in North and South",
       "Maharashtra, Gujarat, UP account for over 63% of D-PNG connections pan-India",
+      "Offshore tax havens’ dollar affair",
+      "Dalal Street ends decade-long winning streak in 2026",
       "From Oman to Tanzania: How the Iran war is redrawing India’s trade map",
       "FM Sitharaman flags global crisis spillovers, unfair burden on developing nations",
       "Delhi World Book fair: A fair like no other",
@@ -48,7 +49,7 @@
       "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent",
       "Greek archaeologists have uncovered a rare Archaic temple with two doorways on a hilltop near ancient Tenea, a design the Culture Ministry links to underworld cults and rituals for divining the future"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "JK",
@@ -57,17 +58,17 @@
     "State": "Jammu and Kashmir",
     "news_count": 9,
     "headlines": [
-      "‘We heard cries for help’: How neighbouring villagers discovered Gurez avalanche tragedy",
+      "Avalanche buries J&amp;K village along LoC, 31 bodies recovered, 25 still missing",
       "Buried under snow: Why Gurez avalanche rescue operation is so challenging",
       "\"High-Danger\" Avalanche Warning Issued For 12 Districts In J&K",
-      "Jammu & Kashmir Avalanche Updates: PM Modi Speaks To Omar Abdullah, Lt Governors Amid Crisis",
       "New Year celebrations LIVE: India rings in 2027",
+      "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
       "At least 31 dead as avalanches hit Gund Gul Sheikh village in Kashmir’s Bandipora",
       "Heavy snowfall, difficult terrain hamper rescue after Gurez avalanche",
-      "Jammu and Kashmir avalanche LIVE: Modi speaks to CM Abdullah, assures Centre’s support as 31 bodies recovered in Gurez",
+      "Jammu and Kashmir avalanche highlights: PM Modi speaks to CM Abdullah, assures Centre's support as 31 bodies recovered",
       "Massive avalanche hits Jammu and Kashmir’s Gurez, CM Omar Abdullah says toll could be near 60"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "MH",
@@ -86,41 +87,24 @@
       "Salman Khan waves to fans from his residence after midnight on 61st birthday, watch video",
       "Rakesh Roshan leases 3,000 sq ft Mumbai office to Brandmovers for Rs 8 lakhs monthly rent"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
-    "Code": "GJ",
-    "Lat": 22.2587,
-    "Long": 71.1924,
-    "State": "Gujarat",
+    "Code": "TG",
+    "Lat": 18.1124,
+    "Long": 79.0193,
+    "State": "Telangana",
     "news_count": 7,
     "headlines": [
-      "14-year-old Ahmedabad boy wrongly diagnosed with cancer, given 4 rounds of chemo",
-      "Gujarat BJP Leader Falls To Death From 9th Floor, No Suicide Note Found",
-      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
-      "Every decision of government needn’t be a big reform: Anand Mahindra",
-      "Big B's Jalsa named in FRESH BOMB THREAT email ahead of New Year, Mumbai Police launch probe",
-      "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
-      "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2"
+      "The crisis of bonded labour in Telangana: Breaking free, falling through the cracks",
+      "Oocyte racket: lookout circular issued against Kalvakuntla Shailima",
+      "Hyderabad rings in 2027 with parties at every turn",
+      "2026, a year of supersized Hyderabad and super-bureaucrats",
+      "SECI proposes ₹5,000-crore renewable energy project  in Bhadradri Kothagudem district",
+      "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
+      "Telangana sets ₹20,000 crore agri export target by 2030"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "KA",
-    "Lat": 15.3173,
-    "Long": 75.7139,
-    "State": "Karnataka",
-    "news_count": 7,
-    "headlines": [
-      "Attacked With Machete, Sticks, Stones On CCTV, Activist Murdered In Karnataka",
-      "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
-      "Uniformed cops cannot sing devotional songs while on duty, says Karnataka Home Minister Priyank Kharge",
-      "Vehicle inspector suspended for bid to burn woman alive in Kalaburagi",
-      "Karnataka Congress plans statewide protests over Centre's drought relief",
-      "Karnataka constable under probe over singing devotional song on duty seeks suspension withdrawal",
-      "Karnataka cop suspended for recording video during Jayanti procession duty, not for singing devotional song: Mysuru police commissioner"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "TN",
@@ -129,85 +113,132 @@
     "State": "Tamil Nadu",
     "news_count": 6,
     "headlines": [
+      "Chennai rings in 2027 with celebrations; elaborate police security in place",
       "32 NH projects delayed in Tamil Nadu due to various reasons: Gadkari",
       "TVK flag colours on government hospital toilet block repainted at Tirukkoyilur after controversy",
-      "Fresh riots inside Madurai Central Prison; two prisoners injured as police open fire",
-      "Villagers block Arcot–Kathiavadi Road in protest against discharge of wastewater into open farm wells",
+      "Multi storey Integrated Outpatient Block to come up at Chengalpattu govt. medical college hospital",
       "10 injured as violence breaks out at Madurai prison on second day; warning shots fired",
       "Why Madras HC struck down Christian quota in Tamil Nadu"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "TG",
-    "Lat": 18.1124,
-    "Long": 79.0193,
-    "State": "Telangana",
-    "news_count": 6,
-    "headlines": [
-      "Hyderabad rings in 2027 with parties at every turn",
-      "2026, a year of supersized Hyderabad and super-bureaucrats",
-      "SECI proposes ₹5,000-crore renewable energy project  in Bhadradri Kothagudem district",
-      "Justice Tapabrata Chakraborty appointed as Chief Justice of Telangana High Court",
-      "Big decisions ahead in 2027 for Hyderabad Metro Rail expansion",
-      "Telangana sets ₹20,000 crore agri export target by 2030"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "PB",
     "Lat": 31.1471,
     "Long": 75.3412,
     "State": "Punjab",
-    "news_count": 5,
+    "news_count": 6,
     "headlines": [
+      "Haryana governor abruptly removed from office",
       "Punjab trekker goes missing on Kedarkantha route in Uttarkashi, search operation launched",
       "AAP Punjab announces new General Secretaries, Secretaries in Punjab unit",
       "BJP sets up Uttar Pradesh screening panel after criticism over Vijender Singh Hooda’s induction",
       "Punjab drone drug-smuggling cases plunge in 2026 after 6-year high in 2025: Govt tells Parliament",
       "Firing outside Chandigarh club hours before Punjabi singer's concert"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
-    "Code": "AP",
-    "Lat": 15.9129,
-    "Long": 79.74,
-    "State": "Andhra Pradesh",
-    "news_count": 4,
+    "Code": "KA",
+    "Lat": 15.3173,
+    "Long": 75.7139,
+    "State": "Karnataka",
+    "news_count": 5,
     "headlines": [
-      "Bengaluru man goes on blind date, gets abducted by fake Andhra cops",
-      "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
-      "NALCO proposes new aluminium plant in Vizianagaram district, seeks 2,000-acre land from government",
-      "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”"
+      "Quarry and crusher plant owners’ meet with Karnataka Chief Minister remains inconclusive, strike to continue",
+      "Uniformed cops cannot sing devotional songs while on duty, says Karnataka Home Minister Priyank Kharge",
+      "Karnataka Congress plans statewide protests over Centre's drought relief",
+      "Karnataka constable under probe over singing devotional song on duty seeks suspension withdrawal",
+      "Karnataka cop suspended for recording video during Jayanti procession duty, not for singing devotional song: Mysuru police commissioner"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "GJ",
+    "Lat": 22.2587,
+    "Long": 71.1924,
+    "State": "Gujarat",
+    "news_count": 5,
+    "headlines": [
+      "Modi charisma key factor in BJP's bid to retain all 26 seats in Gujarat",
+      "Every decision of government needn’t be a big reform: Anand Mahindra",
+      "Big B's Jalsa named in FRESH BOMB THREAT email ahead of New Year, Mumbai Police launch probe",
+      "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan",
+      "EXCLUSIVE: King faces showcasing correction despite Christmas holiday; show count comes down by nearly 10% on Day 2"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "LA",
+    "Lat": 34.2996,
+    "Long": 78.2932,
+    "State": "Ladakh",
+    "news_count": 5,
+    "headlines": [
+      "Avalanche buries J&amp;K village along LoC, 31 bodies recovered, 25 still missing",
+      "After deadly Gurez avalanche, 24 hours red alert issued for J&amp;K, Ladakh",
+      "Efforts to induct heavy machinery on sixth day of avalanche rescue ops in Ladakh",
+      "Nearly 10 feet in 4 days: The storm behind Kashmir's avalanches",
+      "Jammu and Kashmir avalanche highlights: PM Modi speaks to CM Abdullah, assures Centre's support as 31 bodies recovered"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "HR",
+    "Lat": 29.0588,
+    "Long": 76.0856,
+    "State": "Haryana",
+    "news_count": 5,
+    "headlines": [
+      "Haryana governor abruptly removed from office",
+      "Retired IAS officer Rajesh Khullar resigns as Haryana CM's Chief Principal Secretary",
+      "Two cattle smugglers killed as SUV overturns while fleeing police checking in Haryana's Nuh",
+      "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
+      "Firing outside Chandigarh club hours before Punjabi singer's concert"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "BR",
     "Lat": 25.0961,
     "Long": 85.3131,
     "State": "Bihar",
-    "news_count": 3,
+    "news_count": 4,
     "headlines": [
       "Is Bihar looking to lift its 10-yr-old liquor ban? What a decade of ban has cost",
+      "Bihar to install one lakh biogas plants",
       "Allegations against jailed Mokama MLA Anant Singh under probe, action soon: Bihar Speaker",
       "Rare 'intensive' revision in Bihar four months before polls"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
-    "Code": "AS",
-    "Lat": 31.1048,
-    "Long": 77.1734,
-    "State": "Assam",
-    "news_count": 3,
+    "Code": "CT",
+    "Lat": 21.2787,
+    "Long": 81.8661,
+    "State": "Chhattisgarh",
+    "news_count": 4,
     "headlines": [
-      "At 21, Assam hockey captain faces heartbreaking choice: Sport or survival",
-      "Firing for over 45 minutes from Nagaland at Assam border outpost site, says Jorhat cop",
-      "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
+      "Refusing to marry isn’t rape if promise wasn’t dishonest: Chhattisgarh HC",
+      "‘MARS gang’ responsible for Chhattisgarh Assembly vandalism: Bhupesh Baghel",
+      "Bastar survey shows encouraging participation in education, childcare schemes: Govt to Rajya Sabha",
+      "Dalal Street ends decade-long winning streak in 2026"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "WB",
+    "Lat": 22.9868,
+    "Long": 87.855,
+    "State": "West Bengal",
+    "news_count": 4,
+    "headlines": [
+      "Haryana governor abruptly removed from office",
+      "Rajdhani-like speed, lower fare: Daily Amrit Bharat to link Delhi, Howrah",
+      "Eastern Railway gets seven new EMU trains in 2027",
+      "West Bengal to introduce ‘one class, one teacher’ system across primary schools"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "UP",
@@ -220,95 +251,45 @@
       "BJP sets up Uttar Pradesh screening panel after criticism over Vijender Singh Hooda’s induction",
       "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "HR",
-    "Lat": 29.0588,
-    "Long": 76.0856,
-    "State": "Haryana",
-    "news_count": 3,
-    "headlines": [
-      "Two cattle smugglers killed as SUV overturns while fleeing police checking in Haryana's Nuh",
-      "Haryana governor Ashim Kumar Ghosh ceases to hold office with immediate effect; Gulab Chand Kataria steps in",
-      "Firing outside Chandigarh club hours before Punjabi singer's concert"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 3,
-    "headlines": [
-      "Kerala man gets Rs 97,000 after Canara Bank ATM fails to dispense Rs 10,000",
-      "11-year-old girl killed, nine injured after vehicle overturns in Idukki",
-      "Kerala school arts festival to get a green makeover with novel waste management initiatives"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "LA",
-    "Lat": 34.2996,
-    "Long": 78.2932,
-    "State": "Ladakh",
-    "news_count": 3,
-    "headlines": [
-      "Efforts to induct heavy machinery on sixth day of avalanche rescue ops in Ladakh",
-      "Nearly 10 feet in 4 days: The storm behind Kashmir's avalanches",
-      "Jammu and Kashmir avalanche LIVE: Modi speaks to CM Abdullah, assures Centre’s support as 31 bodies recovered in Gurez"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "CT",
-    "Lat": 21.2787,
-    "Long": 81.8661,
-    "State": "Chhattisgarh",
-    "news_count": 3,
-    "headlines": [
-      "Refusing to marry isn’t rape if promise wasn’t dishonest: Chhattisgarh HC",
-      "‘MARS gang’ responsible for Chhattisgarh Assembly vandalism: Bhupesh Baghel",
-      "Bastar survey shows encouraging participation in education, childcare schemes: Govt to Rajya Sabha"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "ML",
-    "Lat": 25.467,
-    "Long": 91.3662,
-    "State": "Meghalaya",
-    "news_count": 2,
-    "headlines": [
-      "3 More Bodies Recovered From Blast-Hit Meghalaya Coal Mine, Death Count Now 13",
-      "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "HP",
     "Lat": 31.1048,
     "Long": 77.1734,
     "State": "Himachal Pradesh",
-    "news_count": 2,
+    "news_count": 3,
     "headlines": [
-      "'Heartbreaking': National-level shooter dies in road accident; fraternity in shock",
-      "Man dies by suicide at Mandi House metro station in Delhi, Violet Line services disrupted"
+      "Snowfall forces closure of 240 roads in Himachal; no trace of missing labourers in Chamba",
+      "Man dies by suicide at Mandi House metro station in Delhi, Violet Line services disrupted",
+      "'Heartbreaking': National-level shooter dies in road accident; fraternity in shock"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
-    "Code": "GA",
-    "Lat": 15.2993,
-    "Long": 74.124,
-    "State": "Goa",
+    "Code": "AS",
+    "Lat": 31.1048,
+    "Long": 77.1734,
+    "State": "Assam",
+    "news_count": 3,
+    "headlines": [
+      "At 21, Assam hockey captain faces heartbreaking choice: Sport or survival",
+      "Firing for over 45 minutes from Nagaland at Assam border outpost site, says Jorhat cop",
+      "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
     "news_count": 2,
     "headlines": [
-      "Is Tu Aa Bhi Ja the title of Ahaan and Aneet's next?",
-      "SCOOP: Mohit Suri's next with Ahaan Panday and Aneet Padda tentatively titled Tu Aa Bhi Ja"
+      "11-year-old girl killed, nine injured after vehicle overturns in Idukki",
+      "'Athimanoharam' BO day 8: Mohanlal's film earns Rs 1.50 cr on Thursday"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "UT",
@@ -320,7 +301,30 @@
       "Man, 24, visiting ancestral village with friends for New Year found dead in Uttarakhand forest: Police",
       "Prabhas arrives in Dehradun as ‘Spirit’ begins Mussoorie schedule"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "AP",
+    "Lat": 15.9129,
+    "Long": 79.74,
+    "State": "Andhra Pradesh",
+    "news_count": 2,
+    "headlines": [
+      "Leopard cub rescued from stray dog attack in Sri Sathya Sai district",
+      "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "GA",
+    "Lat": 15.2993,
+    "Long": 74.124,
+    "State": "Goa",
+    "news_count": 1,
+    "headlines": [
+      "SCOOP: Mohit Suri's next with Ahaan Panday and Aneet Padda tentatively titled Tu Aa Bhi Ja"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "DH",
@@ -331,7 +335,7 @@
     "headlines": [
       "Daman MP's New Year's Eve Offer To Drunk Drivers: 600 Beds And Lemonade"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "CH",
@@ -342,7 +346,18 @@
     "headlines": [
       "Firing outside Chandigarh club hours before Punjabi singer's concert"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "OD",
+    "Lat": 20.9517,
+    "Long": 85.0985,
+    "State": "Odisha",
+    "news_count": 1,
+    "headlines": [
+      "Women from families where child marriage is detected won’t be considered for Subhadra scheme; Odisha Govt"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "MP",
@@ -353,18 +368,7 @@
     "headlines": [
       "'Heartbreaking': National-level shooter dies in road accident; fraternity in shock"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "OD",
-    "Lat": 20.9517,
-    "Long": 85.0985,
-    "State": "Odisha",
-    "news_count": 1,
-    "headlines": [
-      "BHEL gains 3% after receiving limited notice to proceed for Odisha power project"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "NL",
@@ -375,7 +379,18 @@
     "headlines": [
       "Firing for over 45 minutes from Nagaland at Assam border outpost site, says Jorhat cop"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
+  },
+  {
+    "Code": "ML",
+    "Lat": 25.467,
+    "Long": 91.3662,
+    "State": "Meghalaya",
+    "news_count": 1,
+    "headlines": [
+      "Three more bodies recovered from blast-hit Meghalaya coal mine, toll rises to 13"
+    ],
+    "last_updated": "2027-01-01 06:33:25 AM"
   },
   {
     "Code": "MN",
@@ -386,17 +401,6 @@
     "headlines": [
       "Swapan Dasgupta defends Lagnajita Chakraborty, says BJP does not believe in banning artists"
     ],
-    "last_updated": "2027-01-01 12:48:22 AM"
-  },
-  {
-    "Code": "WB",
-    "Lat": 22.9868,
-    "Long": 87.855,
-    "State": "West Bengal",
-    "news_count": 1,
-    "headlines": [
-      "West Bengal to introduce ‘one class, one teacher’ system across primary schools"
-    ],
-    "last_updated": "2027-01-01 12:48:22 AM"
+    "last_updated": "2027-01-01 06:33:25 AM"
   }
 ]
