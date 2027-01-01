@@ -4,14 +4,18 @@
     "Lat": 28.7041,
     "Long": 77.1025,
     "State": "Delhi",
-    "news_count": 33,
+    "news_count": 37,
     "headlines": [
-      "North Wales woman grows her own willow, has made baskets by hand for 40 years",
+      "After Muizzu's attack, Delhi says Maldives remains an important ally",
+      "7 burnt alive in Andhra as India sees 30 road deaths on 1st day of year",
+      "Teenager rescued after 5 days buried under snow, wreckage in north Kashmir",
+      "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive",
       "Delhi Sets Up 5-Member Panel To Study Uniform Civil Code Implementation",
-      "72 Dead In Avalanches In J&K's Gurez, At Least 10 Still Missing As Extent Becomes Clearer",
+      "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
+      "22 streets in Perambur, Vyasarpadi to get a ₹42-cr. makeover in six months",
+      "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
       "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
       "Three killed, two injured in road accidents following New Year celebrations in Bengaluru",
-      "Central assistance given as per drought manual prepared in UPA regime, says BJP",
       "Sikkim rolls out online permit system for tourists visiting protected areas; offline applications no longer accepted",
       "Twin flowers, two camps: TMC marks foundation day amid bitter factional divide",
       "Delhi govt schools begin winter break; 238 teams to survey out-of-school children till January 15",
@@ -40,7 +44,7 @@
       "Bath dig uncovers Roman helmet fragment and Georgian wig curlers",
       "Greek archaeologists have uncovered a rare Archaic temple with two doorways on a hilltop near ancient Tenea, a design the Culture Ministry links to underworld cults and rituals for divining the future"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "MH",
@@ -50,9 +54,9 @@
     "news_count": 16,
     "headlines": [
       "Bank of Maharashtra customers report ‘zero balance’ after salary credit; bank responds",
-      "Caught on cam: Sword-wielding attackers storm Nanded court, hack murder accused to death",
+      "Maharashtra to set up medicine warehouses with cold-chain facilities in 20 districts, including Mumbai",
+      "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
       "‘Nadeyuva Doni’ premiere show in Hubballi on January 2",
-      "Bank of Maharashtra cyber heist accused was arrested in Hyderabad over ₹21.07-lakh cyber fraud",
       "Driver held for issuing death threats to CM Suvendu Adhikari has Pakistan, Bangladesh links: Bengal police",
       "Bank of Maharashtra fraud: Woman allegedly used Telegram to share accounts with Chinese nationals",
       "5 juveniles accused in Pune's 2026 Katraj murder among 10 booked for attacking eyewitness",
@@ -66,20 +70,21 @@
       "Disha Patani rents Mumbai apartment for Rs 3.07 lakh monthly; pays Rs 12 lakh security deposit",
       "Salman Khan waves to fans from his residence after midnight on 61st birthday, watch video"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "TG",
     "Lat": 18.1124,
     "Long": 79.0193,
     "State": "Telangana",
-    "news_count": 11,
+    "news_count": 12,
     "headlines": [
+      "Telangana High Court sets norms for AI usage in administration",
+      "Hyderabad rings in 2027 with parties at every turn",
+      "Telangana police recruitment board releases preliminary key for constable examination",
       "BJP to chalk out political roadmap at Khammam meet",
       "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
       "Telangana DGP urges police to prioritise law and order, public safety in 2027",
-      "5 Ayyappa devotees from Karimnagar among six feared killed in road accident in AP",
-      "Bank of Maharashtra cyber heist accused was arrested in Hyderabad over ₹21.07-lakh cyber fraud",
       "KTR's wife Shailima faces lookout notice in Telangana oocyte extraction racket",
       "Hyderabad man drowns at Melbourne beach, family seeks emergency visas for relatives",
       "Telangana government plans to restore ancient Hyderabad stepwells through HYDRAA",
@@ -87,62 +92,25 @@
       "Rohit on the verge of history! Two major records await India star against Zimbabwe",
       "Anirudh Ravichander joins Ram Charan and Sukumar’s ‘RC17’"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "KA",
     "Lat": 15.3173,
     "Long": 75.7139,
     "State": "Karnataka",
-    "news_count": 10,
+    "news_count": 8,
     "headlines": [
       "Horror on Andhra Pradesh highway: Container truck crash sets two cars ablaze, 7 dead",
+      "Karnataka gets new Chief Justice",
+      "Karnataka: Tomato prices plunge, farmers struggle to recover money invested for cultivation",
       "Karnataka Lokayukta issues notice to former Bengaluru West City Corporation Joint Commissioner",
       "‘Nadeyuva Doni’ premiere show in Hubballi on January 2",
       "Liquor sales revenue rises nearly 10% on NYE compared to previous year in Karnataka",
       "Karnataka government will act against private finance companies that harass farmers: Minister",
-      "To mark golden jubilee, Bangalore Development Authority gets new logo",
-      "Bidar ZP CEO launches ‘Nammuralle Dudiyona Baa’ campaign at Mandakanalli",
-      "Centre approves four-lane highway construction of Ballari-Moka; ₹1,489.76 crore sanctioned for     23.87-km stretch on NH-167",
-      "Bhima Koregaon victory anniversary observed in Bidar",
       "Karnataka elephant death: Probe panel rules out tranquilliser overdose, identifies critical lapse"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "AP",
-    "Lat": 15.9129,
-    "Long": 79.74,
-    "State": "Andhra Pradesh",
-    "news_count": 8,
-    "headlines": [
-      "Horror on Andhra Pradesh highway: Container truck crash sets two cars ablaze, 7 dead",
-      "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
-      "Sabarimala pilgrims, including father-son duo from Karimnagar, among seven feared burnt alive in road accident in Andhra Pradesh",
-      "New Year celebrations push up liquor sales in Andhra Pradesh by 58% on Zero Night",
-      "Sri Sathya Sai district pushes green drive amid El Niño conditions",
-      "Four engineering students killed as car hits motorcycle, rams tractor in Andhra Pradesh’s Nandyal: Police",
-      "‘Dragon’: Jr NTR unveils bloodied New Year poster",
-      "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "KL",
-    "Lat": 10.8505,
-    "Long": 76.2711,
-    "State": "Kerala",
-    "news_count": 7,
-    "headlines": [
-      "Migrant worker escapes snakebite as viper emerges from waste sack in Keralam’s Kozhikode",
-      "Kerala HC refuses to stay I&B Ministry  order cancelling broadcasting permission of Reporter TV",
-      "Drug haul prompts tighter checks on inter-State goods carriers",
-      "Kerala HC directs ADM to consider Thiruvambady devaswom’s plea to conduct fireworks display",
-      "Left leaders, KUWJ condemn Union govt.’s broadcast ban on Reporter TV",
-      "Regulations on forest route to Sabarimala during Makaravilakku season: Idukki Collector",
-      "Kerala court sentences man to 10 years in jail for sexually abusing daughter"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "GJ",
@@ -159,52 +127,131 @@
       "Every decision of government needn’t be a big reform: Anand Mahindra",
       "SCOOP: Aryan Khan conceptualized and co-directed his King cameo with Siddharth Anand and Shah Rukh Khan"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
-    "Code": "JK",
-    "Lat": 33.7782,
-    "Long": 76.5762,
-    "State": "Jammu and Kashmir",
-    "news_count": 5,
+    "Code": "AP",
+    "Lat": 15.9129,
+    "Long": 79.74,
+    "State": "Andhra Pradesh",
+    "news_count": 7,
     "headlines": [
-      "'Hands Stained With Blood': BJP Blames Jammu And Kashmir Government For Gurez Tragedy",
-      "Jammu & Kashmir Avalanche Updates: Death Count In Gurez Tragedy Rises To 72",
-      "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD",
-      "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
-      "65 feared killed as avalanche smothers remote Jammu and Kashmir village"
+      "7 burnt alive in Andhra as India sees 30 road deaths on 1st day of year",
+      "Horror on Andhra Pradesh highway: Container truck crash sets two cars ablaze, 7 dead",
+      "Seven people burnt alive as container lorry crushes two cars in Sri Sathya Sai district of Andhra Pradesh",
+      "Sabarimala pilgrims, including father-son duo from Karimnagar, among seven feared burnt alive in road accident in Andhra Pradesh",
+      "Four engineering students killed as car hits motorcycle, rams tractor in Andhra Pradesh’s Nandyal: Police",
+      "‘Dragon’: Jr NTR unveils bloodied New Year poster",
+      "Yeh Hai Mohabbatein actress Krishna Mukherjee and Chirag Batliwala announce separation in joint statement: “We tried, we learned, we made memories”"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
-    "Code": "UP",
-    "Lat": 26.8467,
-    "Long": 80.9462,
-    "State": "Uttar Pradesh",
-    "news_count": 5,
+    "Code": "PB",
+    "Lat": 31.1471,
+    "Long": 75.3412,
+    "State": "Punjab",
+    "news_count": 6,
     "headlines": [
-      "2027 vs 2029: Why Congress-SP are in a ‘seat-uationship’",
-      "Domestic airfares surge 7.7% on newer routes since October; Kochi flights get costlier",
-      "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
-      "Teen girl from Uttar Pradesh with speech disability sexually assaulted by unidentified men in Thanjavur",
-      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+      "Chandigarh PNG firm told to refund doubled meter rent, pay Rs 15,000 each",
+      "Punjab's 19-year-old builds Rs 70 lakh dairy empire, inspires youth to stay back",
+      "'Let Sukhbir Badal Contest': Raja Warring's Gidderbaha Gambit In Punjab Polls",
+      "Armed Men Enter Home, Assault African Students Celebrating New Year In Punjab",
+      "Pakistan's ISI Terror Trail: Another Arrest Over Punjab Traffic Cop's Murder",
+      "'In my own city?: Diljit Dosanjh questions petitions against his Ludhiana concert"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "TN",
+    "Lat": 11.1271,
+    "Long": 78.6569,
+    "State": "Tamil Nadu",
+    "news_count": 6,
+    "headlines": [
+      "After Muizzu's attack, Delhi says Maldives remains an important ally",
+      "Dog bite cases surge in Tamil Nadu; Salem district tops the list",
+      "Tamil Nadu sees marginal dip in PE-VC investment deals, but emerging ventures attract funding",
+      "History-sheeter murdered in Madurai",
+      "Tamil Nadu CM Vijay seeks  ₹8,000 cr as financial assistance from Centre for drought relief",
+      "Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "AS",
     "Lat": 31.1048,
     "Long": 77.1734,
     "State": "Assam",
-    "news_count": 5,
+    "news_count": 6,
     "headlines": [
+      "Assam CM hopes State becomes a rare earth minerals hub in 10 years",
       "Assam at top for second consecutive year in implementing new criminal laws: Himanta",
       "Assam could become rare earth minerals hub in 5-10 years, says CM Himanta Biswa Sarma",
       "Three killed as motorcycle collides head-on with ambulance in Assam’s Biswanath: Police",
       "India to get own mobile brand in 2027: Vaishnaw",
       "'Done deal': CM Himanta Biswa Sarma on NDA seat-sharing for Assam polls"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "JK",
+    "Lat": 33.7782,
+    "Long": 76.5762,
+    "State": "Jammu and Kashmir",
+    "news_count": 6,
+    "headlines": [
+      "Trapped under 15 feet of snow: How Gurez villagers' night of fear turned tragic",
+      "Teenager rescued after 5 days buried under snow, wreckage in north Kashmir",
+      "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive",
+      "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD",
+      "Days after avalanche, 7-year-old boy found alive in Jammu and Kashmir's Gurez",
+      "65 feared killed as avalanche smothers remote Jammu and Kashmir village"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "KL",
+    "Lat": 10.8505,
+    "Long": 76.2711,
+    "State": "Kerala",
+    "news_count": 5,
+    "headlines": [
+      "'Ayodhya Consecration Day' Marked On Kerala Calendar, Probe Ordered After Row",
+      "Two teenagers drown during New Year sea outing in Kollam",
+      "Migrant worker escapes snakebite as viper emerges from waste sack in Keralam’s Kozhikode",
+      "Kerala HC refuses to stay I&B Ministry  order cancelling broadcasting permission of Reporter TV",
+      "Kerala court sentences man to 10 years in jail for sexually abusing daughter"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "BR",
+    "Lat": 25.0961,
+    "Long": 85.3131,
+    "State": "Bihar",
+    "news_count": 4,
+    "headlines": [
+      "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+      "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness",
+      "Vacancies to rise in various departments for male candidates after Bihar women quota rule tweak",
+      "Rare 'intensive' revision in Bihar four months before polls"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "UP",
+    "Lat": 26.8467,
+    "Long": 80.9462,
+    "State": "Uttar Pradesh",
+    "news_count": 4,
+    "headlines": [
+      "2027 vs 2029: Why Congress-SP are in a ‘seat-uationship’",
+      "24 Amrit Bharat train services will be introduced in next 12 months: Vaishnaw",
+      "Keralam govt. sparks controversy by marking Ayodhya temple consecration day on State calendar",
+      "You can now watch Ayodhya Ram Mandir morning Aarti live daily"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "WB",
@@ -218,20 +265,20 @@
       "Kolkata couple found dead inside flat on New Year's eve, police suspect murder-suicide",
       "Rohit on the verge of history! Two major records await India star against Zimbabwe"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
-    "Code": "TN",
-    "Lat": 11.1271,
+    "Code": "MP",
+    "Lat": 22.9734,
     "Long": 78.6569,
-    "State": "Tamil Nadu",
+    "State": "Madhya Pradesh",
     "news_count": 3,
     "headlines": [
-      "Teen girl from Uttar Pradesh with speech disability sexually assaulted by unidentified men in Thanjavur",
-      "Tamil Nadu CM Vijay seeks  ₹8,000 cr as financial assistance from Centre for drought relief",
-      "Ramkrishna Titagarh Rail Wheels commences production at forged wheel unit in Tamil Nadu"
+      "SBI data theft case: Maharashtra Cyber arrests 20-year-old polytechnic student from Madhya Pradesh",
+      "Sunny Deol's 'Suryaa' gets CBFC clearance after legal storm over portrayal of doctors",
+      "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "SK",
@@ -244,33 +291,7 @@
       "Sikkim rolls out online permit system for tourists visiting protected areas",
       "India to update threatened species list, revise national inventory of invasive species, parliament told"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "BR",
-    "Lat": 25.0961,
-    "Long": 85.3131,
-    "State": "Bihar",
-    "news_count": 3,
-    "headlines": [
-      "Bihar to introduce Vande Mataram textbooks for students from classes 3 to 12 to promote awareness",
-      "Vacancies to rise in various departments for male candidates after Bihar women quota rule tweak",
-      "Rare 'intensive' revision in Bihar four months before polls"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "PB",
-    "Lat": 31.1471,
-    "Long": 75.3412,
-    "State": "Punjab",
-    "news_count": 3,
-    "headlines": [
-      "Punjab's 19-year-old builds Rs 70 lakh dairy empire, inspires youth to stay back",
-      "Pakistan's ISI Terror Trail: Another Arrest Over Punjab Traffic Cop's Murder",
-      "'In my own city?: Diljit Dosanjh questions petitions against his Ludhiana concert"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "RJ",
@@ -279,11 +300,24 @@
     "State": "Rajasthan",
     "news_count": 3,
     "headlines": [
-      "Domestic airfares surge 7.7% on newer routes since October; Kochi flights get costlier",
+      "High Court revives 1988 case against Rajasthan BJP president, 28 others",
       "Rahul Gandhi’s tough line on allies raises Ekla Chalo question but the party’s poll performance calls for caution",
       "‘Change of govt can’t end trial’: Rajasthan HC reopens 1988 case against BJP state president, ex MLA"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "MN",
+    "Lat": 24.6637,
+    "Long": 93.9063,
+    "State": "Manipur",
+    "news_count": 3,
+    "headlines": [
+      "PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh",
+      "NIA arrests key accused in Manipur ethnic violence from Odisha’s Angul",
+      "Ex-CM Biren Singh meets PM Modi days after getting Manipur BJP campaign chief role"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "GA",
@@ -295,31 +329,7 @@
       "Noida, Navi Mumbai, Mopa: India's newer airports are seeing different growth trajectories",
       "SCOOP: Mohit Suri's next with Ahaan Panday and Aneet Padda tentatively titled Tu Aa Bhi Ja"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "MN",
-    "Lat": 24.6637,
-    "Long": 93.9063,
-    "State": "Manipur",
-    "news_count": 2,
-    "headlines": [
-      "PM Modi Concerned Over Manipur Situation, Assured Steps To Restore Peace: Biren Singh",
-      "Ex-CM Biren Singh meets PM Modi days after getting Manipur BJP campaign chief role"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
-  },
-  {
-    "Code": "MP",
-    "Lat": 22.9734,
-    "Long": 78.6569,
-    "State": "Madhya Pradesh",
-    "news_count": 2,
-    "headlines": [
-      "Sunny Deol's 'Suryaa' gets CBFC clearance after legal storm over portrayal of doctors",
-      "Ranveer Singh to reunite with Aditya Dhar for an ambitious ensemble film; project to go on floors in July 2027: Report"
-    ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "HP",
@@ -330,7 +340,29 @@
     "headlines": [
       "J&K, Himachal Pradesh likely to receive heavy snowfall on January 3, temperature to rise in NCT Delhi: IMD"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "CH",
+    "Lat": 30.7333,
+    "Long": 76.7794,
+    "State": "Chandigarh",
+    "news_count": 1,
+    "headlines": [
+      "Chandigarh PNG firm told to refund doubled meter rent, pay Rs 15,000 each"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "HR",
+    "Lat": 29.0588,
+    "Long": 76.0856,
+    "State": "Haryana",
+    "news_count": 1,
+    "headlines": [
+      "Chandigarh PNG firm told to refund doubled meter rent, pay Rs 15,000 each"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "ML",
@@ -341,7 +373,7 @@
     "headlines": [
       "Rescue called off at illegal Meghalaya coal mine days after blast killed 13; five arrested"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "OD",
@@ -352,7 +384,18 @@
     "headlines": [
       "From Punch to Tiger Kumar: The 10 animals that lived rent-free in our heads in 2026"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
+  },
+  {
+    "Code": "LA",
+    "Lat": 34.2996,
+    "Long": 78.2932,
+    "State": "Ladakh",
+    "news_count": 1,
+    "headlines": [
+      "Death toll in avalanche-hit Gurez valley rises to 72, overall 85, one rescued alive"
+    ],
+    "last_updated": "2027-01-02 04:33:21 AM"
   },
   {
     "Code": "UT",
@@ -363,6 +406,6 @@
     "headlines": [
       "Two men from Meerut die after car plunges into Ganga canal in Haridwar"
     ],
-    "last_updated": "2027-01-01 11:20:55 PM"
+    "last_updated": "2027-01-02 04:33:21 AM"
   }
 ]
